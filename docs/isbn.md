@@ -1,7 +1,7 @@
 # ISBN 错误
 ## <https://bgm.tv/group/topic/404801>
 
-total 214
+total 213
 
 | url | error |
 | --- |  ---  |
@@ -42,7 +42,6 @@ total 214
 | <https://bgm.tv/subject/377940> | 不是合法的 isbn13 <code>9789997198111</code> |
 | <https://bgm.tv/subject/422670> | 预期之外的 ISBN 格式 `2109000188218` |
 | <https://bgm.tv/subject/422672> | 预期之外的 ISBN 格式 `2109000271606` |
-| <https://bgm.tv/subject/423295> | 不是合法的 isbn13 <code>9787799323463</code> |
 | <https://bgm.tv/subject/426943> | 预期之外的 ISBN 格式 `9771671688163` |
 | <https://bgm.tv/subject/431976> | 预期之外的 ISBN 格式 `6974882251307` |
 | <https://bgm.tv/subject/433392> | 预期之外的 ISBN 格式 `10173-303` |
