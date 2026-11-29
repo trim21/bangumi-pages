@@ -1,6 +1,6 @@
 # 待处理的条目修改
 
-total 332
+total 335
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
@@ -87,13 +87,13 @@ total 332
 | 709346 | [`アクジョ・クリエイト`](https://bgm.tv/subject/709346) | 删除不可见 Unicode 字符 |
 | 712123 | [`She Doesn't Pay Rent`](https://bgm.tv/subject/712123) | 删除不可见 Unicode 字符 |
 | 724370 | [`Campground Simulator`](https://bgm.tv/subject/724370) | 删除不可见 Unicode 字符 |
-| 412306 | [`I Expect You To Die`](https://bgm.tv/subject/412306) | 删除不可见 Unicode 字符 |
 | 702979 | [`Super Life of Pixel`](https://bgm.tv/subject/702979) | 删除不可见 Unicode 字符 |
 | 706333 | [`Gachimuchi Reloaded`](https://bgm.tv/subject/706333) | 删除不可见 Unicode 字符 |
 | 721736 | [`Filled to the Limit`](https://bgm.tv/subject/721736) | 删除不可见 Unicode 字符 |
 | 724447 | [`Flewfie's Adventure`](https://bgm.tv/subject/724447) | 删除不可见 Unicode 字符 |
 | 730291 | [`Total Arcade Racing`](https://bgm.tv/subject/730291) | 删除不可见 Unicode 字符 |
 | 704231 | [`Sorcery Is for Saps`](https://bgm.tv/subject/704231) | 删除不可见 Unicode 字符 |
+| 412306 | [`I Expect You To Die`](https://bgm.tv/subject/412306) | 删除不可见 Unicode 字符 |
 | 710027 | [`The Guild Volume 2`](https://bgm.tv/subject/710027) | 删除不可见 Unicode 字符 |
 | 720776 | [`イン・ザ・ボックス`](https://bgm.tv/subject/720776) | 删除不可见 Unicode 字符 |
 | 724351 | [`Fairy Tale Academy`](https://bgm.tv/subject/724351) | 删除不可见 Unicode 字符 |
@@ -124,6 +124,7 @@ total 332
 | 719243 | [`상수리나무 아래​`](https://bgm.tv/subject/719243) | 删除不可见 Unicode 字符 |
 | 722630 | [`Charmcraft Idle`](https://bgm.tv/subject/722630) | 删除不可见 Unicode 字符 |
 | 724042 | [`Spiral Splatter`](https://bgm.tv/subject/724042) | 删除不可见 Unicode 字符 |
+| 727624 | [`Dungeon Dilemma`](https://bgm.tv/subject/727624) | 删除不可见 Unicode 字符 |
 | 730512 | [`Contract Killer`](https://bgm.tv/subject/730512) | 删除不可见 Unicode 字符 |
 | 731023 | [`Catch the Witch`](https://bgm.tv/subject/731023) | 删除不可见 Unicode 字符 |
 | 732386 | [`Brain Marmelade`](https://bgm.tv/subject/732386) | 删除不可见 Unicode 字符 |
@@ -145,11 +146,11 @@ total 332
 | 725201 | [`Persuasion RPG`](https://bgm.tv/subject/725201) | 删除不可见 Unicode 字符 |
 | 727906 | [`To Find A Home`](https://bgm.tv/subject/727906) | 删除不可见 Unicode 字符 |
 | 728199 | [`Outer Frontier`](https://bgm.tv/subject/728199) | 删除不可见 Unicode 字符 |
-| 728473 | [`YOU vs Zombies`](https://bgm.tv/subject/728473) | 删除不可见 Unicode 字符 |
 | 731911 | [`Robot Rhapsody`](https://bgm.tv/subject/731911) | 删除不可见 Unicode 字符 |
 | 732963 | [`Guilded Hearts`](https://bgm.tv/subject/732963) | 删除不可见 Unicode 字符 |
 | 722644 | [`Silk and Sabre`](https://bgm.tv/subject/722644) | 删除不可见 Unicode 字符 |
 | 718577 | [`三国演义有声剧`](https://bgm.tv/subject/718577) | 删除不可见 Unicode 字符 |
+| 728473 | [`YOU vs Zombies`](https://bgm.tv/subject/728473) | 删除不可见 Unicode 字符 |
 | 702460 | [`RIP - Trilogy`](https://bgm.tv/subject/702460) | 删除不可见 Unicode 字符 |
 | 702465 | [`Venice Deluxe`](https://bgm.tv/subject/702465) | 删除不可见 Unicode 字符 |
 | 702688 | [`Max Gentlemen`](https://bgm.tv/subject/702688) | 删除不可见 Unicode 字符 |
@@ -160,9 +161,11 @@ total 332
 | 725042 | [`Pigeon Hunter`](https://bgm.tv/subject/725042) | 删除不可见 Unicode 字符 |
 | 725147 | [`Scanner Force`](https://bgm.tv/subject/725147) | 删除不可见 Unicode 字符 |
 | 728166 | [`Pictassembler`](https://bgm.tv/subject/728166) | 删除不可见 Unicode 字符 |
+| 728401 | [`Persona Shard`](https://bgm.tv/subject/728401) | 删除不可见 Unicode 字符 |
 | 733659 | [`Blink Planets`](https://bgm.tv/subject/733659) | 删除不可见 Unicode 字符 |
 | 722300 | [`Furry College`](https://bgm.tv/subject/722300) | 删除不可见 Unicode 字符 |
 | 724407 | [`Bikini Island`](https://bgm.tv/subject/724407) | 删除不可见 Unicode 字符 |
+| 735136 | [`DIVARSE LYRIX`](https://bgm.tv/subject/735136) | 删除不可见 Unicode 字符 |
 | 661717 | [`Hull Rupture`](https://bgm.tv/subject/661717) | 删除不可见 Unicode 字符 |
 | 705011 | [`StickDodgeVR`](https://bgm.tv/subject/705011) | 删除不可见 Unicode 字符 |
 | 710271 | [`Raygun Chess`](https://bgm.tv/subject/710271) | 删除不可见 Unicode 字符 |
@@ -225,8 +228,8 @@ total 332
 | 732749 | [`OrbRider`](https://bgm.tv/subject/732749) | 删除不可见 Unicode 字符 |
 | 732939 | [`Ardarium`](https://bgm.tv/subject/732939) | 删除不可见 Unicode 字符 |
 | 721185 | [`51:22:51`](https://bgm.tv/subject/721185) | 删除不可见 Unicode 字符 |
-| 727878 | [`Tank 99`](https://bgm.tv/subject/727878) | 删除不可见 Unicode 字符 |
 | 731304 | [`Pusheep`](https://bgm.tv/subject/731304) | 删除不可见 Unicode 字符 |
+| 727878 | [`Tank 99`](https://bgm.tv/subject/727878) | 删除不可见 Unicode 字符 |
 | 716092 | [`大人物`](https://bgm.tv/subject/716092) | 删除不可见 Unicode 字符 |
 | 718236 | [`兰陵王`](https://bgm.tv/subject/718236) | 删除不可见 Unicode 字符 |
 | 719276 | [`맞바람​`](https://bgm.tv/subject/719276) | 删除不可见 Unicode 字符 |
