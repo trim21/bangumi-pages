@@ -1,24 +1,10 @@
 # 待处理的条目修改
 
-total 325
+total 314
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 702527 | [`Nancy Drew: The Creature of Kapu Cave`](https://bgm.tv/subject/702527) | 删除不可见 Unicode 字符 |
-| 713585 | [`Black Hammer Volume 1: Secret Origins`](https://bgm.tv/subject/713585) | 删除不可见 Unicode 字符 |
-| 721965 | [`Miracle Warrior of Mountains and Seas`](https://bgm.tv/subject/721965) | 删除不可见 Unicode 字符 |
-| 723644 | [`Puzzle Box: 10-in-1 Puzzle Collection`](https://bgm.tv/subject/723644) | 删除不可见 Unicode 字符 |
-| 706434 | [`Mosaic Hearts Preview (Chap 00 - 01)`](https://bgm.tv/subject/706434) | 删除不可见 Unicode 字符 |
-| 702489 | [`Samantha Swift and the Golden Touch`](https://bgm.tv/subject/702489) | 删除不可见 Unicode 字符 |
-| 728028 | [`Amazing Adventures Around the World`](https://bgm.tv/subject/728028) | 删除不可见 Unicode 字符 |
-| 707463 | [`Buffy Season 11: Giles--Girl Blue`](https://bgm.tv/subject/707463) | 删除不可见 Unicode 字符 |
-| 708678 | [`Empowered Deluxe Edition Volume 3`](https://bgm.tv/subject/708678) | 删除不可见 Unicode 字符 |
-| 730577 | [`Retrieving The Past Steam EDITION`](https://bgm.tv/subject/730577) | 删除不可见 Unicode 字符 |
-| 704575 | [`The Filmmaker - A Text Adventure`](https://bgm.tv/subject/704575) | 删除不可见 Unicode 字符 |
-| 716363 | [`Poliklinika: Physician Simulator`](https://bgm.tv/subject/716363) | 删除不可见 Unicode 字符 |
-| 722159 | [`Kevin Toms Football Star Manager`](https://bgm.tv/subject/722159) | 删除不可见 Unicode 字符 |
-| 729989 | [`Ghoulboy - Dark Sword of Goblin`](https://bgm.tv/subject/729989) | 删除不可见 Unicode 字符 |
-| 725548 | [`Hammer & Harvest: Dwarven Roots`](https://bgm.tv/subject/725548) | 删除不可见 Unicode 字符 |
+| 736381 | [`Shadow Sacrament: The Roots of Evil`](https://bgm.tv/subject/736381) | 删除不可见 Unicode 字符 |
 | 711844 | [`Groo: Friends and Foes Volume 2`](https://bgm.tv/subject/711844) | 删除不可见 Unicode 字符 |
 | 711845 | [`Groo: Friends and Foes Volume 3`](https://bgm.tv/subject/711845) | 删除不可见 Unicode 字符 |
 | 716368 | [`내 ID는 강남미인! - 둘만의 시간`](https://bgm.tv/subject/716368) | 删除不可见 Unicode 字符 |
@@ -187,6 +173,7 @@ total 325
 | 728434 | [`Fate of Gun`](https://bgm.tv/subject/728434) | 删除不可见 Unicode 字符 |
 | 729289 | [`Girl Design`](https://bgm.tv/subject/729289) | 删除不可见 Unicode 字符 |
 | 734034 | [`Mining Mike`](https://bgm.tv/subject/734034) | 删除不可见 Unicode 字符 |
+| 734865 | [`ChiaroScuro‎`](https://bgm.tv/subject/734865) | 删除不可见 Unicode 字符 |
 | 704471 | [`Cubians VR`](https://bgm.tv/subject/704471) | 删除不可见 Unicode 字符 |
 | 720953 | [`Kid Hallow`](https://bgm.tv/subject/720953) | 删除不可见 Unicode 字符 |
 | 732008 | [`First Bite`](https://bgm.tv/subject/732008) | 删除不可见 Unicode 字符 |
@@ -231,6 +218,7 @@ total 325
 | 703775 | [`OESE`](https://bgm.tv/subject/703775) | 删除不可见 Unicode 字符 |
 | 704184 | [`CUDA`](https://bgm.tv/subject/704184) | 删除不可见 Unicode 字符 |
 | 732848 | [`STAX`](https://bgm.tv/subject/732848) | 删除不可见 Unicode 字符 |
+| 310760 | [`がんばれ!キッカーズスペシャル ひとりぼっちのエースストライカー`](https://bgm.tv/subject/310760) | 删除重复字段 |
 | 73900 | [`問題児たちが異世界から来るそうですよ？ Vol.1 特典CD`](https://bgm.tv/subject/73900) | 删除重复字段 |
 | 297321 | [`悪魔の手毬唄～金田一耕助、ふたたび～`](https://bgm.tv/subject/297321) | 删除重复字段 |
 | 556465 | [`Scarlet Driverz 160 from 東方紅魔郷`](https://bgm.tv/subject/556465) | 删除重复字段 |
@@ -240,6 +228,7 @@ total 325
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 7348 | [`STAR DRIVER 輝きのタクト`](https://bgm.tv/subject/7348) | 删除重复字段 |
+| 56995 | [`がんばれ!キッカーズ`](https://bgm.tv/subject/56995) | 删除重复字段 |
 | 89706 | [`劇場版 NINKU -忍空-`](https://bgm.tv/subject/89706) | 删除重复字段 |
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
 | 23452 | [`みどりのマキバオー`](https://bgm.tv/subject/23452) | 删除重复字段 |
