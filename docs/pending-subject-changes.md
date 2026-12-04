@@ -1,27 +1,10 @@
 # 待处理的条目修改
 
-total 314
+total 296
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 736381 | [`Shadow Sacrament: The Roots of Evil`](https://bgm.tv/subject/736381) | 删除不可见 Unicode 字符 |
-| 711844 | [`Groo: Friends and Foes Volume 2`](https://bgm.tv/subject/711844) | 删除不可见 Unicode 字符 |
-| 711845 | [`Groo: Friends and Foes Volume 3`](https://bgm.tv/subject/711845) | 删除不可见 Unicode 字符 |
-| 716368 | [`내 ID는 강남미인! - 둘만의 시간`](https://bgm.tv/subject/716368) | 删除不可见 Unicode 字符 |
-| 721851 | [`Anime Girls: Highschool of Dead`](https://bgm.tv/subject/721851) | 删除不可见 Unicode 字符 |
-| 711147 | [`The Massive Volume 3: Longship`](https://bgm.tv/subject/711147) | 删除不可见 Unicode 字符 |
-| 708583 | [`Dept. H Volume 3: Decompressed`](https://bgm.tv/subject/708583) | 删除不可见 Unicode 字符 |
-| 713266 | [`ロスタイムに餞を Home and Away`](https://bgm.tv/subject/713266) | 删除不可见 Unicode 字符 |
-| 721078 | [`Master of The Earth: Chapter 1`](https://bgm.tv/subject/721078) | 删除不可见 Unicode 字符 |
-| 724498 | [`Courier: A Cyberpunk Adventure`](https://bgm.tv/subject/724498) | 删除不可见 Unicode 字符 |
-| 719016 | [`守護神の住む地 -Ein Weltende-`](https://bgm.tv/subject/719016) | 删除不可见 Unicode 字符 |
-| 727613 | [`SurrounDead Poly ‌Japan Sakura`](https://bgm.tv/subject/727613) | 删除不可见 Unicode 字符 |
-| 716998 | [`にゃんにゃんきゅるるん猫濃度`](https://bgm.tv/subject/716998) | 删除不可见 Unicode 字符 |
-| 707225 | [`Fm45's Sprite Man Adventures`](https://bgm.tv/subject/707225) | 删除不可见 Unicode 字符 |
-| 707354 | [`The Black Beetle: Kara Bocek`](https://bgm.tv/subject/707354) | 删除不可见 Unicode 字符 |
-| 712755 | [`Space Usagi: Death and Honor`](https://bgm.tv/subject/712755) | 删除不可见 Unicode 字符 |
-| 728039 | [`3D Ultra Minigolf Adventures`](https://bgm.tv/subject/728039) | 删除不可见 Unicode 字符 |
-| 721958 | [`Viola: The Heroine's Melody`](https://bgm.tv/subject/721958) | 删除不可见 Unicode 字符 |
+| 736495 | [`The Adventures of Ronald McDonald: McTreasure Island`](https://bgm.tv/subject/736495) | 删除不可见 Unicode 字符 |
 | 706673 | [`重生团宠：影帝夫人又穷又凶​`](https://bgm.tv/subject/706673) | 删除不可见 Unicode 字符 |
 | 734696 | [`Bryan Talbot's Brainstorm!`](https://bgm.tv/subject/734696) | 删除不可见 Unicode 字符 |
 | 711772 | [`The Return of the Gremlins`](https://bgm.tv/subject/711772) | 删除不可见 Unicode 字符 |
@@ -312,7 +295,6 @@ total 314
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
 | 722703 | [`蟻の棲み家`](https://bgm.tv/subject/722703) | 统一 ISBN 写法 |
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
-| 724232 | [`野火の夜`](https://bgm.tv/subject/724232) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
 | 722161 | [`青い罠`](https://bgm.tv/subject/722161) | 统一 ISBN 写法 |
 | 711468 | [`Snuff`](https://bgm.tv/subject/711468) | 统一 ISBN 写法 |
