@@ -1,25 +1,9 @@
 # 待处理的条目修改
 
-total 296
+total 284
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 736495 | [`The Adventures of Ronald McDonald: McTreasure Island`](https://bgm.tv/subject/736495) | 删除不可见 Unicode 字符 |
-| 706673 | [`重生团宠：影帝夫人又穷又凶​`](https://bgm.tv/subject/706673) | 删除不可见 Unicode 字符 |
-| 734696 | [`Bryan Talbot's Brainstorm!`](https://bgm.tv/subject/734696) | 删除不可见 Unicode 字符 |
-| 711772 | [`The Return of the Gremlins`](https://bgm.tv/subject/711772) | 删除不可见 Unicode 字符 |
-| 730578 | [`After School Murder Club!!`](https://bgm.tv/subject/730578) | 删除不可见 Unicode 字符 |
-| 730206 | [`Mission: It's Complicated`](https://bgm.tv/subject/730206) | 删除不可见 Unicode 字符 |
-| 447233 | [`극악한 그대를 살리기 위해`](https://bgm.tv/subject/447233) | 删除不可见 Unicode 字符 |
-| 714308 | [`最強の暗殺者、猫になる。`](https://bgm.tv/subject/714308) | 删除不可见 Unicode 字符 |
-| 720774 | [`あの日にかえりたくはない`](https://bgm.tv/subject/720774) | 删除不可见 Unicode 字符 |
-| 726923 | [`为了捞大哥我被迫权倾朝野`](https://bgm.tv/subject/726923) | 删除不可见 Unicode 字符 |
-| 726053 | [`Friendship vs The World`](https://bgm.tv/subject/726053) | 删除不可见 Unicode 字符 |
-| 690134 | [`おさななじみと夏の7日間`](https://bgm.tv/subject/690134) | 删除不可见 Unicode 字符 |
-| 704052 | [`The Electric Shocktopus`](https://bgm.tv/subject/704052) | 删除不可见 Unicode 字符 |
-| 706314 | [`Realm of the Ghost King`](https://bgm.tv/subject/706314) | 删除不可见 Unicode 字符 |
-| 707347 | [`Bill and Ted Are Doomed`](https://bgm.tv/subject/707347) | 删除不可见 Unicode 字符 |
-| 708654 | [`Emily and the Strangers`](https://bgm.tv/subject/708654) | 删除不可见 Unicode 字符 |
 | 732017 | [`Thank You for Your Time`](https://bgm.tv/subject/732017) | 删除不可见 Unicode 字符 |
 | 701813 | [`Starfinder: Afterlight`](https://bgm.tv/subject/701813) | 删除不可见 Unicode 字符 |
 | 704151 | [`TURGUL: RAPID FIGHTING`](https://bgm.tv/subject/704151) | 删除不可见 Unicode 字符 |
@@ -228,8 +212,10 @@ total 296
 | 465712 | [`邂逅と再会`](https://bgm.tv/subject/465712) | 删除重复字段 |
 | 466756 | [`大夏守墓人`](https://bgm.tv/subject/466756) | 删除重复字段 |
 | 467066 | [`The Thing`](https://bgm.tv/subject/467066) | 删除重复字段 |
+| 242741 | [`通灵妃`](https://bgm.tv/subject/242741) | 删除重复字段 |
 | 322045 | [`金魚妻`](https://bgm.tv/subject/322045) | 删除重复字段 |
 | 229624 | [`追憶`](https://bgm.tv/subject/229624) | 删除重复字段 |
+| 736799 | [`STAR`](https://bgm.tv/subject/736799) | 删除重复字段 |
 | 718614 | [`死に戻り皇女は前世の夫の初恋を成就させるため、身代わりの死を望む 下`](https://bgm.tv/subject/718614) | 统一 ISBN 写法 |
 | 709510 | [`The Art of Magic: The Gathering - War of the Spark`](https://bgm.tv/subject/709510) | 统一 ISBN 写法 |
 | 719269 | [`よるのにわ : よるのにわでおきたこときみにはなすよ`](https://bgm.tv/subject/719269) | 统一 ISBN 写法 |
@@ -272,6 +258,7 @@ total 296
 | 708862 | [`一撃悩殺♡サツキ先生`](https://bgm.tv/subject/708862) | 统一 ISBN 写法 |
 | 710396 | [`終着駅で待ち合わせ`](https://bgm.tv/subject/710396) | 统一 ISBN 写法 |
 | 719156 | [`The Garden of Rama`](https://bgm.tv/subject/719156) | 统一 ISBN 写法 |
+| 736682 | [`エントツにのぼる子`](https://bgm.tv/subject/736682) | 统一 ISBN 写法 |
 | 713221 | [`無関係な死•時の崖`](https://bgm.tv/subject/713221) | 统一 ISBN 写法 |
 | 395630 | [`極めてかもしだ 1`](https://bgm.tv/subject/395630) | 统一 ISBN 写法 |
 | 395631 | [`極めてかもしだ 2`](https://bgm.tv/subject/395631) | 统一 ISBN 写法 |
@@ -297,6 +284,7 @@ total 296
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
 | 722161 | [`青い罠`](https://bgm.tv/subject/722161) | 统一 ISBN 写法 |
+| 736685 | [`りん子`](https://bgm.tv/subject/736685) | 统一 ISBN 写法 |
 | 711468 | [`Snuff`](https://bgm.tv/subject/711468) | 统一 ISBN 写法 |
 | 734590 | [`芭蕉`](https://bgm.tv/subject/734590) | 统一 ISBN 写法 |
 | 725113 | [`荘子`](https://bgm.tv/subject/725113) | 统一 ISBN 写法 |
