@@ -1,19 +1,9 @@
 # 待处理的条目修改
 
-total 284
+total 277
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 732017 | [`Thank You for Your Time`](https://bgm.tv/subject/732017) | 删除不可见 Unicode 字符 |
-| 701813 | [`Starfinder: Afterlight`](https://bgm.tv/subject/701813) | 删除不可见 Unicode 字符 |
-| 704151 | [`TURGUL: RAPID FIGHTING`](https://bgm.tv/subject/704151) | 删除不可见 Unicode 字符 |
-| 705085 | [`Peninsular War Battles`](https://bgm.tv/subject/705085) | 删除不可见 Unicode 字符 |
-| 711379 | [`The story begins -RE:-`](https://bgm.tv/subject/711379) | 删除不可见 Unicode 字符 |
-| 720766 | [`ミッドナイト・スナック`](https://bgm.tv/subject/720766) | 删除不可见 Unicode 字符 |
-| 730169 | [`Flex Apocalypse Racing`](https://bgm.tv/subject/730169) | 删除不可见 Unicode 字符 |
-| 625794 | [`カルドセプト ビギンズ`](https://bgm.tv/subject/625794) | 删除不可见 Unicode 字符 |
-| 703308 | [`Guardians of Victoria`](https://bgm.tv/subject/703308) | 删除不可见 Unicode 字符 |
-| 718124 | [`我的房分你一半 第一季`](https://bgm.tv/subject/718124) | 删除不可见 Unicode 字符 |
 | 725454 | [`Breath of Digital God`](https://bgm.tv/subject/725454) | 删除不可见 Unicode 字符 |
 | 730085 | [`Choice of the Vampire`](https://bgm.tv/subject/730085) | 删除不可见 Unicode 字符 |
 | 730534 | [`Flexibility and Girls`](https://bgm.tv/subject/730534) | 删除不可见 Unicode 字符 |
@@ -195,6 +185,7 @@ total 284
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 7348 | [`STAR DRIVER 輝きのタクト`](https://bgm.tv/subject/7348) | 删除重复字段 |
+| 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
 | 56995 | [`がんばれ!キッカーズ`](https://bgm.tv/subject/56995) | 删除重复字段 |
 | 89706 | [`劇場版 NINKU -忍空-`](https://bgm.tv/subject/89706) | 删除重复字段 |
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
@@ -256,7 +247,6 @@ total 284
 | 719256 | [`Lives of Bitter Rain`](https://bgm.tv/subject/719256) | 统一 ISBN 写法 |
 | 707627 | [`The Art of Sam Yang`](https://bgm.tv/subject/707627) | 统一 ISBN 写法 |
 | 708862 | [`一撃悩殺♡サツキ先生`](https://bgm.tv/subject/708862) | 统一 ISBN 写法 |
-| 710396 | [`終着駅で待ち合わせ`](https://bgm.tv/subject/710396) | 统一 ISBN 写法 |
 | 719156 | [`The Garden of Rama`](https://bgm.tv/subject/719156) | 统一 ISBN 写法 |
 | 736682 | [`エントツにのぼる子`](https://bgm.tv/subject/736682) | 统一 ISBN 写法 |
 | 713221 | [`無関係な死•時の崖`](https://bgm.tv/subject/713221) | 统一 ISBN 写法 |
@@ -270,13 +260,16 @@ total 284
 | 706253 | [`The King's City`](https://bgm.tv/subject/706253) | 统一 ISBN 写法 |
 | 706791 | [`The Trespassers`](https://bgm.tv/subject/706791) | 统一 ISBN 写法 |
 | 598004 | [`情繫三生：天寶`](https://bgm.tv/subject/598004) | 统一 ISBN 写法 |
+| 736972 | [`ダリヤ・ダリヤ`](https://bgm.tv/subject/736972) | 统一 ISBN 写法 |
 | 718974 | [`スクープ!青春`](https://bgm.tv/subject/718974) | 统一 ISBN 写法 |
 | 736120 | [`青のマーブル`](https://bgm.tv/subject/736120) | 统一 ISBN 写法 |
 | 91 | [`xxxHOLiC (2)`](https://bgm.tv/subject/91) | 统一 ISBN 写法 |
 | 88596 | [`くまみこ (1)`](https://bgm.tv/subject/88596) | 统一 ISBN 写法 |
 | 718047 | [`羅刹の家 (4)`](https://bgm.tv/subject/718047) | 统一 ISBN 写法 |
+| 736971 | [`恋人のいる街`](https://bgm.tv/subject/736971) | 统一 ISBN 写法 |
 | 608386 | [`十鬼の絆 壱`](https://bgm.tv/subject/608386) | 统一 ISBN 写法 |
 | 608387 | [`十鬼の絆 弐`](https://bgm.tv/subject/608387) | 统一 ISBN 写法 |
+| 737068 | [`0秒前の彼女`](https://bgm.tv/subject/737068) | 统一 ISBN 写法 |
 | 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
 | 433478 | [`旅のラゴス`](https://bgm.tv/subject/433478) | 统一 ISBN 写法 |
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
