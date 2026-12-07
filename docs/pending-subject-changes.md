@@ -1,17 +1,9 @@
 # 待处理的条目修改
 
-total 277
+total 271
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 725454 | [`Breath of Digital God`](https://bgm.tv/subject/725454) | 删除不可见 Unicode 字符 |
-| 730085 | [`Choice of the Vampire`](https://bgm.tv/subject/730085) | 删除不可见 Unicode 字符 |
-| 730534 | [`Flexibility and Girls`](https://bgm.tv/subject/730534) | 删除不可见 Unicode 字符 |
-| 732113 | [`Dr. Trolley's Problem`](https://bgm.tv/subject/732113) | 删除不可见 Unicode 字符 |
-| 3013 | [`ご愁傷さま二ノ宮くん`](https://bgm.tv/subject/3013) | 删除不可见 Unicode 字符 |
-| 707013 | [`Coffee Bar Renovator`](https://bgm.tv/subject/707013) | 删除不可见 Unicode 字符 |
-| 704453 | [`くちづけのそのあとで​`](https://bgm.tv/subject/704453) | 删除不可见 Unicode 字符 |
-| 706335 | [`Struggle For Talyria`](https://bgm.tv/subject/706335) | 删除不可见 Unicode 字符 |
 | 709346 | [`アクジョ・クリエイト`](https://bgm.tv/subject/709346) | 删除不可见 Unicode 字符 |
 | 712123 | [`She Doesn't Pay Rent`](https://bgm.tv/subject/712123) | 删除不可见 Unicode 字符 |
 | 724370 | [`Campground Simulator`](https://bgm.tv/subject/724370) | 删除不可见 Unicode 字符 |
@@ -230,6 +222,7 @@ total 277
 | 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 统一 ISBN 写法 |
 | 717780 | [`ラジオの仏 : 山本の夢辞書1975-2004`](https://bgm.tv/subject/717780) | 统一 ISBN 写法 |
 | 712054 | [`百合写真集 オンナノコたちのヒミツ`](https://bgm.tv/subject/712054) | 统一 ISBN 写法 |
+| 737310 | [`風立ちぬ　宮崎 駿の妄想カムバック`](https://bgm.tv/subject/737310) | 统一 ISBN 写法 |
 | 719264 | [`裏町セレナーデ : 滝田ゆう作品集`](https://bgm.tv/subject/719264) | 统一 ISBN 写法 |
 | 603281 | [`アンジェリーク ルトゥール（2）`](https://bgm.tv/subject/603281) | 统一 ISBN 写法 |
 | 699010 | [`The Transformers: Dark Prelude`](https://bgm.tv/subject/699010) | 统一 ISBN 写法 |
@@ -275,6 +268,7 @@ total 277
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
 | 722703 | [`蟻の棲み家`](https://bgm.tv/subject/722703) | 统一 ISBN 写法 |
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
+| 737256 | [`微笑的魚`](https://bgm.tv/subject/737256) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
 | 722161 | [`青い罠`](https://bgm.tv/subject/722161) | 统一 ISBN 写法 |
 | 736685 | [`りん子`](https://bgm.tv/subject/736685) | 统一 ISBN 写法 |
