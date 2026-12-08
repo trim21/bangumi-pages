@@ -1,24 +1,9 @@
 # 待处理的条目修改
 
-total 271
+total 259
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 709346 | [`アクジョ・クリエイト`](https://bgm.tv/subject/709346) | 删除不可见 Unicode 字符 |
-| 712123 | [`She Doesn't Pay Rent`](https://bgm.tv/subject/712123) | 删除不可见 Unicode 字符 |
-| 724370 | [`Campground Simulator`](https://bgm.tv/subject/724370) | 删除不可见 Unicode 字符 |
-| 721736 | [`Filled to the Limit`](https://bgm.tv/subject/721736) | 删除不可见 Unicode 字符 |
-| 704231 | [`Sorcery Is for Saps`](https://bgm.tv/subject/704231) | 删除不可见 Unicode 字符 |
-| 412306 | [`I Expect You To Die`](https://bgm.tv/subject/412306) | 删除不可见 Unicode 字符 |
-| 706333 | [`Gachimuchi Reloaded`](https://bgm.tv/subject/706333) | 删除不可见 Unicode 字符 |
-| 702979 | [`Super Life of Pixel`](https://bgm.tv/subject/702979) | 删除不可见 Unicode 字符 |
-| 724447 | [`Flewfie's Adventure`](https://bgm.tv/subject/724447) | 删除不可见 Unicode 字符 |
-| 730291 | [`Total Arcade Racing`](https://bgm.tv/subject/730291) | 删除不可见 Unicode 字符 |
-| 733336 | [`The Call of Krul'ar`](https://bgm.tv/subject/733336) | 删除不可见 Unicode 字符 |
-| 726451 | [`考研单词打分实验室`](https://bgm.tv/subject/726451) | 删除不可见 Unicode 字符 |
-| 733544 | [`Xochi's Apothecary`](https://bgm.tv/subject/733544) | 删除不可见 Unicode 字符 |
-| 707107 | [`Dragon's Vengeance`](https://bgm.tv/subject/707107) | 删除不可见 Unicode 字符 |
-| 710027 | [`The Guild Volume 2`](https://bgm.tv/subject/710027) | 删除不可见 Unicode 字符 |
 | 720776 | [`イン・ザ・ボックス`](https://bgm.tv/subject/720776) | 删除不可见 Unicode 字符 |
 | 724351 | [`Fairy Tale Academy`](https://bgm.tv/subject/724351) | 删除不可见 Unicode 字符 |
 | 724802 | [`Hyperspace Harvest`](https://bgm.tv/subject/724802) | 删除不可见 Unicode 字符 |
@@ -52,6 +37,7 @@ total 271
 | 730512 | [`Contract Killer`](https://bgm.tv/subject/730512) | 删除不可见 Unicode 字符 |
 | 732386 | [`Brain Marmelade`](https://bgm.tv/subject/732386) | 删除不可见 Unicode 字符 |
 | 732659 | [`Cyber Detective`](https://bgm.tv/subject/732659) | 删除不可见 Unicode 字符 |
+| 737504 | [`Hikari Journeys`](https://bgm.tv/subject/737504) | 删除不可见 Unicode 字符 |
 | 736035 | [`Rosa Mortifera`](https://bgm.tv/subject/736035) | 删除不可见 Unicode 字符 |
 | 727906 | [`To Find A Home`](https://bgm.tv/subject/727906) | 删除不可见 Unicode 字符 |
 | 706108 | [`老婆粉了解一下​`](https://bgm.tv/subject/706108) | 删除不可见 Unicode 字符 |
@@ -162,6 +148,7 @@ total 271
 | 719347 | [`DELETE​`](https://bgm.tv/subject/719347) | 删除不可见 Unicode 字符 |
 | 719380 | [`美人鱼`](https://bgm.tv/subject/719380) | 删除不可见 Unicode 字符 |
 | 720768 | [`赤い月`](https://bgm.tv/subject/720768) | 删除不可见 Unicode 字符 |
+| 737705 | [`싱잇!`](https://bgm.tv/subject/737705) | 删除不可见 Unicode 字符 |
 | 728193 | [`Ants`](https://bgm.tv/subject/728193) | 删除不可见 Unicode 字符 |
 | 733932 | [`告白​`](https://bgm.tv/subject/733932) | 删除不可见 Unicode 字符 |
 | 703775 | [`OESE`](https://bgm.tv/subject/703775) | 删除不可见 Unicode 字符 |
@@ -189,6 +176,7 @@ total 271
 | 199401 | [`愛を乞うひと`](https://bgm.tv/subject/199401) | 删除重复字段 |
 | 392280 | [`人生若如初见`](https://bgm.tv/subject/392280) | 删除重复字段 |
 | 608570 | [`我々は宇宙人`](https://bgm.tv/subject/608570) | 删除重复字段 |
+| 507264 | [`Mermaid Star`](https://bgm.tv/subject/507264) | 删除重复字段 |
 | 171935 | [`少年H 映画`](https://bgm.tv/subject/171935) | 删除重复字段 |
 | 213767 | [`フラガール`](https://bgm.tv/subject/213767) | 删除重复字段 |
 | 293874 | [`おちょやん`](https://bgm.tv/subject/293874) | 删除重复字段 |
