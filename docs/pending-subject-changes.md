@@ -1,53 +1,33 @@
 # 待处理的条目修改
 
-total 259
+total 242
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 720776 | [`イン・ザ・ボックス`](https://bgm.tv/subject/720776) | 删除不可见 Unicode 字符 |
-| 724351 | [`Fairy Tale Academy`](https://bgm.tv/subject/724351) | 删除不可见 Unicode 字符 |
-| 724802 | [`Hyperspace Harvest`](https://bgm.tv/subject/724802) | 删除不可见 Unicode 字符 |
-| 726334 | [`Devour The Kingdom`](https://bgm.tv/subject/726334) | 删除不可见 Unicode 字符 |
-| 731815 | [`Fred's Idle Garden`](https://bgm.tv/subject/731815) | 删除不可见 Unicode 字符 |
-| 706502 | [`Desktop Dinosaurs`](https://bgm.tv/subject/706502) | 删除不可见 Unicode 字符 |
-| 704783 | [`Booper, Get Home!`](https://bgm.tv/subject/704783) | 删除不可见 Unicode 字符 |
-| 705171 | [`Football Mogul 18`](https://bgm.tv/subject/705171) | 删除不可见 Unicode 字符 |
-| 712094 | [`Still in Progress`](https://bgm.tv/subject/712094) | 删除不可见 Unicode 字符 |
-| 725599 | [`Potions Practicum`](https://bgm.tv/subject/725599) | 删除不可见 Unicode 字符 |
-| 727608 | [`Empire of Zombies`](https://bgm.tv/subject/727608) | 删除不可见 Unicode 字符 |
-| 731406 | [`Hyperspace Nebula`](https://bgm.tv/subject/731406) | 删除不可见 Unicode 字符 |
-| 733679 | [`ACHIEVEMENTS CITY`](https://bgm.tv/subject/733679) | 删除不可见 Unicode 字符 |
-| 704831 | [`Boobs vs Zombies`](https://bgm.tv/subject/704831) | 删除不可见 Unicode 字符 |
-| 702493 | [`Virtual Families`](https://bgm.tv/subject/702493) | 删除不可见 Unicode 字符 |
-| 709920 | [`インクルージョン`](https://bgm.tv/subject/709920) | 删除不可见 Unicode 字符 |
-| 720770 | [`はじめてのあくじ`](https://bgm.tv/subject/720770) | 删除不可见 Unicode 字符 |
-| 720771 | [`性にまつわる短編`](https://bgm.tv/subject/720771) | 删除不可见 Unicode 字符 |
-| 720781 | [`スブダニの夏休み`](https://bgm.tv/subject/720781) | 删除不可见 Unicode 字符 |
+| 737745 | [`黒白故事-少年少女はいつか刹那の手をほどく-`](https://bgm.tv/subject/737745) | 删除不可见 Unicode 字符 |
 | 723049 | [`The Lunar Effect`](https://bgm.tv/subject/723049) | 删除不可见 Unicode 字符 |
 | 732448 | [`Duels of Fortune`](https://bgm.tv/subject/732448) | 删除不可见 Unicode 字符 |
-| 705306 | [`Ghostly Horizon`](https://bgm.tv/subject/705306) | 删除不可见 Unicode 字符 |
-| 731023 | [`Catch the Witch`](https://bgm.tv/subject/731023) | 删除不可见 Unicode 字符 |
+| 727624 | [`Dungeon Dilemma`](https://bgm.tv/subject/727624) | 删除不可见 Unicode 字符 |
+| 737504 | [`Hikari Journeys`](https://bgm.tv/subject/737504) | 删除不可见 Unicode 字符 |
 | 704383 | [`Introvert Quest`](https://bgm.tv/subject/704383) | 删除不可见 Unicode 字符 |
+| 705306 | [`Ghostly Horizon`](https://bgm.tv/subject/705306) | 删除不可见 Unicode 字符 |
 | 706375 | [`They have HORNS`](https://bgm.tv/subject/706375) | 删除不可见 Unicode 字符 |
 | 711338 | [`Rain Rëflection`](https://bgm.tv/subject/711338) | 删除不可见 Unicode 字符 |
 | 719243 | [`상수리나무 아래​`](https://bgm.tv/subject/719243) | 删除不可见 Unicode 字符 |
 | 722630 | [`Charmcraft Idle`](https://bgm.tv/subject/722630) | 删除不可见 Unicode 字符 |
 | 724042 | [`Spiral Splatter`](https://bgm.tv/subject/724042) | 删除不可见 Unicode 字符 |
-| 727624 | [`Dungeon Dilemma`](https://bgm.tv/subject/727624) | 删除不可见 Unicode 字符 |
 | 730512 | [`Contract Killer`](https://bgm.tv/subject/730512) | 删除不可见 Unicode 字符 |
+| 731023 | [`Catch the Witch`](https://bgm.tv/subject/731023) | 删除不可见 Unicode 字符 |
 | 732386 | [`Brain Marmelade`](https://bgm.tv/subject/732386) | 删除不可见 Unicode 字符 |
 | 732659 | [`Cyber Detective`](https://bgm.tv/subject/732659) | 删除不可见 Unicode 字符 |
-| 737504 | [`Hikari Journeys`](https://bgm.tv/subject/737504) | 删除不可见 Unicode 字符 |
-| 736035 | [`Rosa Mortifera`](https://bgm.tv/subject/736035) | 删除不可见 Unicode 字符 |
-| 727906 | [`To Find A Home`](https://bgm.tv/subject/727906) | 删除不可见 Unicode 字符 |
-| 706108 | [`老婆粉了解一下​`](https://bgm.tv/subject/706108) | 删除不可见 Unicode 字符 |
 | 718577 | [`三国演义有声剧`](https://bgm.tv/subject/718577) | 删除不可见 Unicode 字符 |
 | 728473 | [`YOU vs Zombies`](https://bgm.tv/subject/728473) | 删除不可见 Unicode 字符 |
 | 580055 | [`あなたを殺す旅`](https://bgm.tv/subject/580055) | 删除不可见 Unicode 字符 |
 | 703480 | [`Tick Tock Isle`](https://bgm.tv/subject/703480) | 删除不可见 Unicode 字符 |
+| 705183 | [`Silicon Zeroes`](https://bgm.tv/subject/705183) | 删除不可见 Unicode 字符 |
 | 703855 | [`Return Zero VR`](https://bgm.tv/subject/703855) | 删除不可见 Unicode 字符 |
 | 704391 | [`Juniper Theory`](https://bgm.tv/subject/704391) | 删除不可见 Unicode 字符 |
-| 705183 | [`Silicon Zeroes`](https://bgm.tv/subject/705183) | 删除不可见 Unicode 字符 |
+| 706108 | [`老婆粉了解一下​`](https://bgm.tv/subject/706108) | 删除不可见 Unicode 字符 |
 | 706136 | [`老婆粉了解一下​​`](https://bgm.tv/subject/706136) | 删除不可见 Unicode 字符 |
 | 710576 | [`House of Night`](https://bgm.tv/subject/710576) | 删除不可见 Unicode 字符 |
 | 720769 | [`チキュウズィン`](https://bgm.tv/subject/720769) | 删除不可见 Unicode 字符 |
@@ -57,37 +37,39 @@ total 259
 | 722644 | [`Silk and Sabre`](https://bgm.tv/subject/722644) | 删除不可见 Unicode 字符 |
 | 723621 | [`Dungeon Island`](https://bgm.tv/subject/723621) | 删除不可见 Unicode 字符 |
 | 725201 | [`Persuasion RPG`](https://bgm.tv/subject/725201) | 删除不可见 Unicode 字符 |
+| 727906 | [`To Find A Home`](https://bgm.tv/subject/727906) | 删除不可见 Unicode 字符 |
 | 728199 | [`Outer Frontier`](https://bgm.tv/subject/728199) | 删除不可见 Unicode 字符 |
 | 731911 | [`Robot Rhapsody`](https://bgm.tv/subject/731911) | 删除不可见 Unicode 字符 |
 | 732963 | [`Guilded Hearts`](https://bgm.tv/subject/732963) | 删除不可见 Unicode 字符 |
-| 722300 | [`Furry College`](https://bgm.tv/subject/722300) | 删除不可见 Unicode 字符 |
+| 736035 | [`Rosa Mortifera`](https://bgm.tv/subject/736035) | 删除不可见 Unicode 字符 |
 | 735136 | [`DIVARSE LYRIX`](https://bgm.tv/subject/735136) | 删除不可见 Unicode 字符 |
+| 728401 | [`Persona Shard`](https://bgm.tv/subject/728401) | 删除不可见 Unicode 字符 |
 | 702460 | [`RIP - Trilogy`](https://bgm.tv/subject/702460) | 删除不可见 Unicode 字符 |
 | 702465 | [`Venice Deluxe`](https://bgm.tv/subject/702465) | 删除不可见 Unicode 字符 |
 | 702688 | [`Max Gentlemen`](https://bgm.tv/subject/702688) | 删除不可见 Unicode 字符 |
 | 716168 | [`爵迹·临界天下`](https://bgm.tv/subject/716168) | 删除不可见 Unicode 字符 |
-| 728401 | [`Persona Shard`](https://bgm.tv/subject/728401) | 删除不可见 Unicode 字符 |
 | 718908 | [`쓰레기의 사정​`](https://bgm.tv/subject/718908) | 删除不可见 Unicode 字符 |
 | 720779 | [`あまね on WAX`](https://bgm.tv/subject/720779) | 删除不可见 Unicode 字符 |
 | 720978 | [`Flappy Octane`](https://bgm.tv/subject/720978) | 删除不可见 Unicode 字符 |
+| 722300 | [`Furry College`](https://bgm.tv/subject/722300) | 删除不可见 Unicode 字符 |
 | 724407 | [`Bikini Island`](https://bgm.tv/subject/724407) | 删除不可见 Unicode 字符 |
 | 725042 | [`Pigeon Hunter`](https://bgm.tv/subject/725042) | 删除不可见 Unicode 字符 |
 | 725147 | [`Scanner Force`](https://bgm.tv/subject/725147) | 删除不可见 Unicode 字符 |
 | 728166 | [`Pictassembler`](https://bgm.tv/subject/728166) | 删除不可见 Unicode 字符 |
 | 733659 | [`Blink Planets`](https://bgm.tv/subject/733659) | 删除不可见 Unicode 字符 |
-| 713172 | [`Quince Blume`](https://bgm.tv/subject/713172) | 删除不可见 Unicode 字符 |
-| 720765 | [`からくり彼女`](https://bgm.tv/subject/720765) | 删除不可见 Unicode 字符 |
+| 720783 | [`薩哈嗹幻視國`](https://bgm.tv/subject/720783) | 删除不可见 Unicode 字符 |
 | 731302 | [`Dear Monster`](https://bgm.tv/subject/731302) | 删除不可见 Unicode 字符 |
 | 734266 | [`25時、赤坂で`](https://bgm.tv/subject/734266) | 删除不可见 Unicode 字符 |
 | 726818 | [`Blightsilver`](https://bgm.tv/subject/726818) | 删除不可见 Unicode 字符 |
 | 661717 | [`Hull Rupture`](https://bgm.tv/subject/661717) | 删除不可见 Unicode 字符 |
 | 705011 | [`StickDodgeVR`](https://bgm.tv/subject/705011) | 删除不可见 Unicode 字符 |
 | 710271 | [`Raygun Chess`](https://bgm.tv/subject/710271) | 删除不可见 Unicode 字符 |
-| 720421 | [`还珠格格手游`](https://bgm.tv/subject/720421) | 删除不可见 Unicode 字符 |
+| 713172 | [`Quince Blume`](https://bgm.tv/subject/713172) | 删除不可见 Unicode 字符 |
 | 720764 | [`ミーカとイツ`](https://bgm.tv/subject/720764) | 删除不可见 Unicode 字符 |
+| 720765 | [`からくり彼女`](https://bgm.tv/subject/720765) | 删除不可见 Unicode 字符 |
 | 720777 | [`スロウアップ`](https://bgm.tv/subject/720777) | 删除不可见 Unicode 字符 |
 | 720778 | [`さんぞうさん`](https://bgm.tv/subject/720778) | 删除不可见 Unicode 字符 |
-| 720783 | [`薩哈嗹幻視國`](https://bgm.tv/subject/720783) | 删除不可见 Unicode 字符 |
+| 720421 | [`还珠格格手游`](https://bgm.tv/subject/720421) | 删除不可见 Unicode 字符 |
 | 722494 | [`False Idylls`](https://bgm.tv/subject/722494) | 删除不可见 Unicode 字符 |
 | 724555 | [`Lead To Gold`](https://bgm.tv/subject/724555) | 删除不可见 Unicode 字符 |
 | 728597 | [`Reborn: Lost`](https://bgm.tv/subject/728597) | 删除不可见 Unicode 字符 |
@@ -96,22 +78,23 @@ total 259
 | 731996 | [`Candy Bear 2`](https://bgm.tv/subject/731996) | 删除不可见 Unicode 字符 |
 | 732057 | [`Ace In Space`](https://bgm.tv/subject/732057) | 删除不可见 Unicode 字符 |
 | 733800 | [`미남이시네요​`](https://bgm.tv/subject/733800) | 删除不可见 Unicode 字符 |
-| 724546 | [`Xenoquarium`](https://bgm.tv/subject/724546) | 删除不可见 Unicode 字符 |
 | 730958 | [`Pulled Over`](https://bgm.tv/subject/730958) | 删除不可见 Unicode 字符 |
+| 734865 | [`ChiaroScuro‎`](https://bgm.tv/subject/734865) | 删除不可见 Unicode 字符 |
 | 703643 | [`A Tofu Tail`](https://bgm.tv/subject/703643) | 删除不可见 Unicode 字符 |
 | 711141 | [`The Massive`](https://bgm.tv/subject/711141) | 删除不可见 Unicode 字符 |
 | 719219 | [`잊혀진 들판​`](https://bgm.tv/subject/719219) | 删除不可见 Unicode 字符 |
 | 722786 | [`Echo Royale`](https://bgm.tv/subject/722786) | 删除不可见 Unicode 字符 |
-| 722951 | [`Tunnel Rats`](https://bgm.tv/subject/722951) | 删除不可见 Unicode 字符 |
 | 723290 | [`Little Farm`](https://bgm.tv/subject/723290) | 删除不可见 Unicode 字符 |
+| 722951 | [`Tunnel Rats`](https://bgm.tv/subject/722951) | 删除不可见 Unicode 字符 |
+| 724546 | [`Xenoquarium`](https://bgm.tv/subject/724546) | 删除不可见 Unicode 字符 |
 | 727648 | [`Devils Hand`](https://bgm.tv/subject/727648) | 删除不可见 Unicode 字符 |
 | 728434 | [`Fate of Gun`](https://bgm.tv/subject/728434) | 删除不可见 Unicode 字符 |
 | 729289 | [`Girl Design`](https://bgm.tv/subject/729289) | 删除不可见 Unicode 字符 |
 | 734034 | [`Mining Mike`](https://bgm.tv/subject/734034) | 删除不可见 Unicode 字符 |
-| 734865 | [`ChiaroScuro‎`](https://bgm.tv/subject/734865) | 删除不可见 Unicode 字符 |
-| 704471 | [`Cubians VR`](https://bgm.tv/subject/704471) | 删除不可见 Unicode 字符 |
+| 737907 | [`눈 녹는 날`](https://bgm.tv/subject/737907) | 删除不可见 Unicode 字符 |
 | 720953 | [`Kid Hallow`](https://bgm.tv/subject/720953) | 删除不可见 Unicode 字符 |
 | 732008 | [`First Bite`](https://bgm.tv/subject/732008) | 删除不可见 Unicode 字符 |
+| 704471 | [`Cubians VR`](https://bgm.tv/subject/704471) | 删除不可见 Unicode 字符 |
 | 715868 | [`我看你有戏`](https://bgm.tv/subject/715868) | 删除不可见 Unicode 字符 |
 | 715870 | [`梦想的声音`](https://bgm.tv/subject/715870) | 删除不可见 Unicode 字符 |
 | 719365 | [`Star Tales`](https://bgm.tv/subject/719365) | 删除不可见 Unicode 字符 |
@@ -121,23 +104,23 @@ total 259
 | 733431 | [`Astrobound`](https://bgm.tv/subject/733431) | 删除不可见 Unicode 字符 |
 | 733806 | [`cold death`](https://bgm.tv/subject/733806) | 删除不可见 Unicode 字符 |
 | 720922 | [`Fleshport`](https://bgm.tv/subject/720922) | 删除不可见 Unicode 字符 |
-| 703870 | [`Blortasia`](https://bgm.tv/subject/703870) | 删除不可见 Unicode 字符 |
 | 703397 | [`Ookibloks`](https://bgm.tv/subject/703397) | 删除不可见 Unicode 字符 |
+| 703870 | [`Blortasia`](https://bgm.tv/subject/703870) | 删除不可见 Unicode 字符 |
 | 719013 | [`러브 오더`](https://bgm.tv/subject/719013) | 删除不可见 Unicode 字符 |
 | 721898 | [`Soulivion`](https://bgm.tv/subject/721898) | 删除不可见 Unicode 字符 |
 | 722505 | [`Make Sail`](https://bgm.tv/subject/722505) | 删除不可见 Unicode 字符 |
 | 724454 | [`h8machine`](https://bgm.tv/subject/724454) | 删除不可见 Unicode 字符 |
 | 724829 | [`Pipo Park`](https://bgm.tv/subject/724829) | 删除不可见 Unicode 字符 |
 | 731649 | [`Above Par`](https://bgm.tv/subject/731649) | 删除不可见 Unicode 字符 |
-| 723004 | [`Here Nya`](https://bgm.tv/subject/723004) | 删除不可见 Unicode 字符 |
-| 728239 | [`Farwoods`](https://bgm.tv/subject/728239) | 删除不可见 Unicode 字符 |
 | 727205 | [`Flare Up`](https://bgm.tv/subject/727205) | 删除不可见 Unicode 字符 |
-| 721185 | [`51:22:51`](https://bgm.tv/subject/721185) | 删除不可见 Unicode 字符 |
+| 724081 | [`Emoji TD`](https://bgm.tv/subject/724081) | 删除不可见 Unicode 字符 |
 | 712555 | [`壮士出征`](https://bgm.tv/subject/712555) | 删除不可见 Unicode 字符 |
 | 717886 | [`四大名助`](https://bgm.tv/subject/717886) | 删除不可见 Unicode 字符 |
-| 724081 | [`Emoji TD`](https://bgm.tv/subject/724081) | 删除不可见 Unicode 字符 |
+| 721185 | [`51:22:51`](https://bgm.tv/subject/721185) | 删除不可见 Unicode 字符 |
+| 723004 | [`Here Nya`](https://bgm.tv/subject/723004) | 删除不可见 Unicode 字符 |
 | 723968 | [`Fishards`](https://bgm.tv/subject/723968) | 删除不可见 Unicode 字符 |
 | 724879 | [`MeetCute`](https://bgm.tv/subject/724879) | 删除不可见 Unicode 字符 |
+| 728239 | [`Farwoods`](https://bgm.tv/subject/728239) | 删除不可见 Unicode 字符 |
 | 732749 | [`OrbRider`](https://bgm.tv/subject/732749) | 删除不可见 Unicode 字符 |
 | 732939 | [`Ardarium`](https://bgm.tv/subject/732939) | 删除不可见 Unicode 字符 |
 | 727878 | [`Tank 99`](https://bgm.tv/subject/727878) | 删除不可见 Unicode 字符 |
@@ -149,10 +132,10 @@ total 259
 | 719380 | [`美人鱼`](https://bgm.tv/subject/719380) | 删除不可见 Unicode 字符 |
 | 720768 | [`赤い月`](https://bgm.tv/subject/720768) | 删除不可见 Unicode 字符 |
 | 737705 | [`싱잇!`](https://bgm.tv/subject/737705) | 删除不可见 Unicode 字符 |
-| 728193 | [`Ants`](https://bgm.tv/subject/728193) | 删除不可见 Unicode 字符 |
 | 733932 | [`告白​`](https://bgm.tv/subject/733932) | 删除不可见 Unicode 字符 |
-| 703775 | [`OESE`](https://bgm.tv/subject/703775) | 删除不可见 Unicode 字符 |
 | 704184 | [`CUDA`](https://bgm.tv/subject/704184) | 删除不可见 Unicode 字符 |
+| 703775 | [`OESE`](https://bgm.tv/subject/703775) | 删除不可见 Unicode 字符 |
+| 728193 | [`Ants`](https://bgm.tv/subject/728193) | 删除不可见 Unicode 字符 |
 | 732848 | [`STAX`](https://bgm.tv/subject/732848) | 删除不可见 Unicode 字符 |
 | 310760 | [`がんばれ!キッカーズスペシャル ひとりぼっちのエースストライカー`](https://bgm.tv/subject/310760) | 删除重复字段 |
 | 73900 | [`問題児たちが異世界から来るそうですよ？ Vol.1 特典CD`](https://bgm.tv/subject/73900) | 删除重复字段 |
@@ -161,22 +144,22 @@ total 259
 | 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 删除重复字段 |
 | 24996 | [`Tinker, Tailor, Soldier, Spy`](https://bgm.tv/subject/24996) | 删除重复字段 |
 | 285455 | [`火垂るの墓 ―ほたるのはか―`](https://bgm.tv/subject/285455) | 删除重复字段 |
-| 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
-| 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 7348 | [`STAR DRIVER 輝きのタクト`](https://bgm.tv/subject/7348) | 删除重复字段 |
+| 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
+| 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
-| 56995 | [`がんばれ!キッカーズ`](https://bgm.tv/subject/56995) | 删除重复字段 |
 | 89706 | [`劇場版 NINKU -忍空-`](https://bgm.tv/subject/89706) | 删除重复字段 |
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
+| 56995 | [`がんばれ!キッカーズ`](https://bgm.tv/subject/56995) | 删除重复字段 |
 | 23452 | [`みどりのマキバオー`](https://bgm.tv/subject/23452) | 删除重复字段 |
 | 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
 | 712665 | [`Get Smart, Again!`](https://bgm.tv/subject/712665) | 删除重复字段 |
 | 719645 | [`Night of Bloom`](https://bgm.tv/subject/719645) | 删除重复字段 |
 | 262709 | [`神ノ牙-JINGA-`](https://bgm.tv/subject/262709) | 删除重复字段 |
+| 507264 | [`Mermaid Star`](https://bgm.tv/subject/507264) | 删除重复字段 |
 | 199401 | [`愛を乞うひと`](https://bgm.tv/subject/199401) | 删除重复字段 |
 | 392280 | [`人生若如初见`](https://bgm.tv/subject/392280) | 删除重复字段 |
 | 608570 | [`我々は宇宙人`](https://bgm.tv/subject/608570) | 删除重复字段 |
-| 507264 | [`Mermaid Star`](https://bgm.tv/subject/507264) | 删除重复字段 |
 | 171935 | [`少年H 映画`](https://bgm.tv/subject/171935) | 删除重复字段 |
 | 213767 | [`フラガール`](https://bgm.tv/subject/213767) | 删除重复字段 |
 | 293874 | [`おちょやん`](https://bgm.tv/subject/293874) | 删除重复字段 |
@@ -198,19 +181,19 @@ total 259
 | 709507 | [`The Art of Magic: The Gathering - Dominaria`](https://bgm.tv/subject/709507) | 统一 ISBN 写法 |
 | 709508 | [`Magic: The Gathering - Concepts and Legends`](https://bgm.tv/subject/709508) | 统一 ISBN 写法 |
 | 709497 | [`The Art of Magic: The Gathering - Zendikar`](https://bgm.tv/subject/709497) | 统一 ISBN 写法 |
-| 709503 | [`The Art of Magic: The Gathering - Kaladesh`](https://bgm.tv/subject/709503) | 统一 ISBN 写法 |
 | 709504 | [`The Art of Magic: The Gathering - Amonkhet`](https://bgm.tv/subject/709504) | 统一 ISBN 写法 |
-| 703935 | [`鎌倉署・小笠原亜澄の事件簿 稲村ヶ崎の落日`](https://bgm.tv/subject/703935) | 统一 ISBN 写法 |
+| 709503 | [`The Art of Magic: The Gathering - Kaladesh`](https://bgm.tv/subject/709503) | 统一 ISBN 写法 |
 | 709509 | [`The Art of Magic: The Gathering - Ravnica`](https://bgm.tv/subject/709509) | 统一 ISBN 写法 |
-| 121898 | [`ガールズ&パンツァー コミックアンソロジー`](https://bgm.tv/subject/121898) | 统一 ISBN 写法 |
+| 703935 | [`鎌倉署・小笠原亜澄の事件簿 稲村ヶ崎の落日`](https://bgm.tv/subject/703935) | 统一 ISBN 写法 |
 | 706715 | [`Blood Communion: A Tale of Prince Lestat`](https://bgm.tv/subject/706715) | 统一 ISBN 写法 |
+| 121898 | [`ガールズ&パンツァー コミックアンソロジー`](https://bgm.tv/subject/121898) | 统一 ISBN 写法 |
 | 709506 | [`The Art of Magic: The Gathering - Ixalan`](https://bgm.tv/subject/709506) | 统一 ISBN 写法 |
 | 304148 | [`陰獣トリステサ― 池上遼一幻想作品集`](https://bgm.tv/subject/304148) | 统一 ISBN 写法 |
-| 707556 | [`Avalon: The Warlock Diaries Vol. 1`](https://bgm.tv/subject/707556) | 统一 ISBN 写法 |
 | 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 统一 ISBN 写法 |
+| 707556 | [`Avalon: The Warlock Diaries Vol. 1`](https://bgm.tv/subject/707556) | 统一 ISBN 写法 |
 | 717780 | [`ラジオの仏 : 山本の夢辞書1975-2004`](https://bgm.tv/subject/717780) | 统一 ISBN 写法 |
-| 712054 | [`百合写真集 オンナノコたちのヒミツ`](https://bgm.tv/subject/712054) | 统一 ISBN 写法 |
 | 737310 | [`風立ちぬ　宮崎 駿の妄想カムバック`](https://bgm.tv/subject/737310) | 统一 ISBN 写法 |
+| 712054 | [`百合写真集 オンナノコたちのヒミツ`](https://bgm.tv/subject/712054) | 统一 ISBN 写法 |
 | 719264 | [`裏町セレナーデ : 滝田ゆう作品集`](https://bgm.tv/subject/719264) | 统一 ISBN 写法 |
 | 603281 | [`アンジェリーク ルトゥール（2）`](https://bgm.tv/subject/603281) | 统一 ISBN 写法 |
 | 699010 | [`The Transformers: Dark Prelude`](https://bgm.tv/subject/699010) | 统一 ISBN 写法 |
@@ -228,8 +211,8 @@ total 259
 | 719256 | [`Lives of Bitter Rain`](https://bgm.tv/subject/719256) | 统一 ISBN 写法 |
 | 707627 | [`The Art of Sam Yang`](https://bgm.tv/subject/707627) | 统一 ISBN 写法 |
 | 708862 | [`一撃悩殺♡サツキ先生`](https://bgm.tv/subject/708862) | 统一 ISBN 写法 |
-| 719156 | [`The Garden of Rama`](https://bgm.tv/subject/719156) | 统一 ISBN 写法 |
 | 736682 | [`エントツにのぼる子`](https://bgm.tv/subject/736682) | 统一 ISBN 写法 |
+| 719156 | [`The Garden of Rama`](https://bgm.tv/subject/719156) | 统一 ISBN 写法 |
 | 713221 | [`無関係な死•時の崖`](https://bgm.tv/subject/713221) | 统一 ISBN 写法 |
 | 395630 | [`極めてかもしだ 1`](https://bgm.tv/subject/395630) | 统一 ISBN 写法 |
 | 395631 | [`極めてかもしだ 2`](https://bgm.tv/subject/395631) | 统一 ISBN 写法 |
@@ -240,21 +223,21 @@ total 259
 | 709613 | [`天使派リョウ (3)`](https://bgm.tv/subject/709613) | 统一 ISBN 写法 |
 | 706253 | [`The King's City`](https://bgm.tv/subject/706253) | 统一 ISBN 写法 |
 | 706791 | [`The Trespassers`](https://bgm.tv/subject/706791) | 统一 ISBN 写法 |
-| 598004 | [`情繫三生：天寶`](https://bgm.tv/subject/598004) | 统一 ISBN 写法 |
 | 736972 | [`ダリヤ・ダリヤ`](https://bgm.tv/subject/736972) | 统一 ISBN 写法 |
+| 598004 | [`情繫三生：天寶`](https://bgm.tv/subject/598004) | 统一 ISBN 写法 |
 | 718974 | [`スクープ!青春`](https://bgm.tv/subject/718974) | 统一 ISBN 写法 |
-| 736120 | [`青のマーブル`](https://bgm.tv/subject/736120) | 统一 ISBN 写法 |
+| 736971 | [`恋人のいる街`](https://bgm.tv/subject/736971) | 统一 ISBN 写法 |
 | 91 | [`xxxHOLiC (2)`](https://bgm.tv/subject/91) | 统一 ISBN 写法 |
 | 88596 | [`くまみこ (1)`](https://bgm.tv/subject/88596) | 统一 ISBN 写法 |
 | 718047 | [`羅刹の家 (4)`](https://bgm.tv/subject/718047) | 统一 ISBN 写法 |
-| 736971 | [`恋人のいる街`](https://bgm.tv/subject/736971) | 统一 ISBN 写法 |
+| 736120 | [`青のマーブル`](https://bgm.tv/subject/736120) | 统一 ISBN 写法 |
+| 737068 | [`0秒前の彼女`](https://bgm.tv/subject/737068) | 统一 ISBN 写法 |
 | 608386 | [`十鬼の絆 壱`](https://bgm.tv/subject/608386) | 统一 ISBN 写法 |
 | 608387 | [`十鬼の絆 弐`](https://bgm.tv/subject/608387) | 统一 ISBN 写法 |
-| 737068 | [`0秒前の彼女`](https://bgm.tv/subject/737068) | 统一 ISBN 写法 |
-| 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
 | 433478 | [`旅のラゴス`](https://bgm.tv/subject/433478) | 统一 ISBN 写法 |
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
 | 722703 | [`蟻の棲み家`](https://bgm.tv/subject/722703) | 统一 ISBN 写法 |
+| 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
 | 737256 | [`微笑的魚`](https://bgm.tv/subject/737256) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
