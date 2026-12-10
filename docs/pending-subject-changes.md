@@ -1,25 +1,9 @@
 # 待处理的条目修改
 
-total 242
+total 229
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 737745 | [`黒白故事-少年少女はいつか刹那の手をほどく-`](https://bgm.tv/subject/737745) | 删除不可见 Unicode 字符 |
-| 723049 | [`The Lunar Effect`](https://bgm.tv/subject/723049) | 删除不可见 Unicode 字符 |
-| 732448 | [`Duels of Fortune`](https://bgm.tv/subject/732448) | 删除不可见 Unicode 字符 |
-| 727624 | [`Dungeon Dilemma`](https://bgm.tv/subject/727624) | 删除不可见 Unicode 字符 |
-| 737504 | [`Hikari Journeys`](https://bgm.tv/subject/737504) | 删除不可见 Unicode 字符 |
-| 704383 | [`Introvert Quest`](https://bgm.tv/subject/704383) | 删除不可见 Unicode 字符 |
-| 705306 | [`Ghostly Horizon`](https://bgm.tv/subject/705306) | 删除不可见 Unicode 字符 |
-| 706375 | [`They have HORNS`](https://bgm.tv/subject/706375) | 删除不可见 Unicode 字符 |
-| 711338 | [`Rain Rëflection`](https://bgm.tv/subject/711338) | 删除不可见 Unicode 字符 |
-| 719243 | [`상수리나무 아래​`](https://bgm.tv/subject/719243) | 删除不可见 Unicode 字符 |
-| 722630 | [`Charmcraft Idle`](https://bgm.tv/subject/722630) | 删除不可见 Unicode 字符 |
-| 724042 | [`Spiral Splatter`](https://bgm.tv/subject/724042) | 删除不可见 Unicode 字符 |
-| 730512 | [`Contract Killer`](https://bgm.tv/subject/730512) | 删除不可见 Unicode 字符 |
-| 731023 | [`Catch the Witch`](https://bgm.tv/subject/731023) | 删除不可见 Unicode 字符 |
-| 732386 | [`Brain Marmelade`](https://bgm.tv/subject/732386) | 删除不可见 Unicode 字符 |
-| 732659 | [`Cyber Detective`](https://bgm.tv/subject/732659) | 删除不可见 Unicode 字符 |
 | 718577 | [`三国演义有声剧`](https://bgm.tv/subject/718577) | 删除不可见 Unicode 字符 |
 | 728473 | [`YOU vs Zombies`](https://bgm.tv/subject/728473) | 删除不可见 Unicode 字符 |
 | 580055 | [`あなたを殺す旅`](https://bgm.tv/subject/580055) | 删除不可见 Unicode 字符 |
@@ -142,12 +126,15 @@ total 242
 | 297321 | [`悪魔の手毬唄～金田一耕助、ふたたび～`](https://bgm.tv/subject/297321) | 删除重复字段 |
 | 556465 | [`Scarlet Driverz 160 from 東方紅魔郷`](https://bgm.tv/subject/556465) | 删除重复字段 |
 | 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 删除重复字段 |
+| 97404 | [`Doctor Who: 2006 The Runaway Bride`](https://bgm.tv/subject/97404) | 删除重复字段 |
 | 24996 | [`Tinker, Tailor, Soldier, Spy`](https://bgm.tv/subject/24996) | 删除重复字段 |
 | 285455 | [`火垂るの墓 ―ほたるのはか―`](https://bgm.tv/subject/285455) | 删除重复字段 |
 | 7348 | [`STAR DRIVER 輝きのタクト`](https://bgm.tv/subject/7348) | 删除重复字段 |
 | 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
+| 10667 | [`Doctor Who (series 2)`](https://bgm.tv/subject/10667) | 删除重复字段 |
+| 10666 | [`Doctor Who (series 1)`](https://bgm.tv/subject/10666) | 删除重复字段 |
 | 89706 | [`劇場版 NINKU -忍空-`](https://bgm.tv/subject/89706) | 删除重复字段 |
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
 | 56995 | [`がんばれ!キッカーズ`](https://bgm.tv/subject/56995) | 删除重复字段 |
