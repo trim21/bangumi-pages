@@ -1,25 +1,9 @@
 # 待处理的条目修改
 
-total 229
+total 214
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 718577 | [`三国演义有声剧`](https://bgm.tv/subject/718577) | 删除不可见 Unicode 字符 |
-| 728473 | [`YOU vs Zombies`](https://bgm.tv/subject/728473) | 删除不可见 Unicode 字符 |
-| 580055 | [`あなたを殺す旅`](https://bgm.tv/subject/580055) | 删除不可见 Unicode 字符 |
-| 703480 | [`Tick Tock Isle`](https://bgm.tv/subject/703480) | 删除不可见 Unicode 字符 |
-| 705183 | [`Silicon Zeroes`](https://bgm.tv/subject/705183) | 删除不可见 Unicode 字符 |
-| 703855 | [`Return Zero VR`](https://bgm.tv/subject/703855) | 删除不可见 Unicode 字符 |
-| 704391 | [`Juniper Theory`](https://bgm.tv/subject/704391) | 删除不可见 Unicode 字符 |
-| 706108 | [`老婆粉了解一下​`](https://bgm.tv/subject/706108) | 删除不可见 Unicode 字符 |
-| 706136 | [`老婆粉了解一下​​`](https://bgm.tv/subject/706136) | 删除不可见 Unicode 字符 |
-| 710576 | [`House of Night`](https://bgm.tv/subject/710576) | 删除不可见 Unicode 字符 |
-| 720769 | [`チキュウズィン`](https://bgm.tv/subject/720769) | 删除不可见 Unicode 字符 |
-| 720772 | [`天使の生存戦略`](https://bgm.tv/subject/720772) | 删除不可见 Unicode 字符 |
-| 720775 | [`途方に暮れ放題`](https://bgm.tv/subject/720775) | 删除不可见 Unicode 字符 |
-| 721367 | [`The Undead War`](https://bgm.tv/subject/721367) | 删除不可见 Unicode 字符 |
-| 722644 | [`Silk and Sabre`](https://bgm.tv/subject/722644) | 删除不可见 Unicode 字符 |
-| 723621 | [`Dungeon Island`](https://bgm.tv/subject/723621) | 删除不可见 Unicode 字符 |
 | 725201 | [`Persuasion RPG`](https://bgm.tv/subject/725201) | 删除不可见 Unicode 字符 |
 | 727906 | [`To Find A Home`](https://bgm.tv/subject/727906) | 删除不可见 Unicode 字符 |
 | 728199 | [`Outer Frontier`](https://bgm.tv/subject/728199) | 删除不可见 Unicode 字符 |
@@ -196,6 +180,7 @@ total 229
 | 704430 | [`くちづけのそのあとで`](https://bgm.tv/subject/704430) | 统一 ISBN 写法 |
 | 719249 | [`City of Last Chances`](https://bgm.tv/subject/719249) | 统一 ISBN 写法 |
 | 719256 | [`Lives of Bitter Rain`](https://bgm.tv/subject/719256) | 统一 ISBN 写法 |
+| 738326 | [`まんが訳　稲生物怪録`](https://bgm.tv/subject/738326) | 统一 ISBN 写法 |
 | 707627 | [`The Art of Sam Yang`](https://bgm.tv/subject/707627) | 统一 ISBN 写法 |
 | 708862 | [`一撃悩殺♡サツキ先生`](https://bgm.tv/subject/708862) | 统一 ISBN 写法 |
 | 736682 | [`エントツにのぼる子`](https://bgm.tv/subject/736682) | 统一 ISBN 写法 |
