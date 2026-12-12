@@ -1,21 +1,9 @@
 # 待处理的条目修改
 
-total 214
+total 201
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 725201 | [`Persuasion RPG`](https://bgm.tv/subject/725201) | 删除不可见 Unicode 字符 |
-| 727906 | [`To Find A Home`](https://bgm.tv/subject/727906) | 删除不可见 Unicode 字符 |
-| 728199 | [`Outer Frontier`](https://bgm.tv/subject/728199) | 删除不可见 Unicode 字符 |
-| 731911 | [`Robot Rhapsody`](https://bgm.tv/subject/731911) | 删除不可见 Unicode 字符 |
-| 732963 | [`Guilded Hearts`](https://bgm.tv/subject/732963) | 删除不可见 Unicode 字符 |
-| 736035 | [`Rosa Mortifera`](https://bgm.tv/subject/736035) | 删除不可见 Unicode 字符 |
-| 735136 | [`DIVARSE LYRIX`](https://bgm.tv/subject/735136) | 删除不可见 Unicode 字符 |
-| 728401 | [`Persona Shard`](https://bgm.tv/subject/728401) | 删除不可见 Unicode 字符 |
-| 702460 | [`RIP - Trilogy`](https://bgm.tv/subject/702460) | 删除不可见 Unicode 字符 |
-| 702465 | [`Venice Deluxe`](https://bgm.tv/subject/702465) | 删除不可见 Unicode 字符 |
-| 702688 | [`Max Gentlemen`](https://bgm.tv/subject/702688) | 删除不可见 Unicode 字符 |
-| 716168 | [`爵迹·临界天下`](https://bgm.tv/subject/716168) | 删除不可见 Unicode 字符 |
 | 718908 | [`쓰레기의 사정​`](https://bgm.tv/subject/718908) | 删除不可见 Unicode 字符 |
 | 720779 | [`あまね on WAX`](https://bgm.tv/subject/720779) | 删除不可见 Unicode 字符 |
 | 720978 | [`Flappy Octane`](https://bgm.tv/subject/720978) | 删除不可见 Unicode 字符 |
@@ -113,7 +101,6 @@ total 214
 | 97404 | [`Doctor Who: 2006 The Runaway Bride`](https://bgm.tv/subject/97404) | 删除重复字段 |
 | 24996 | [`Tinker, Tailor, Soldier, Spy`](https://bgm.tv/subject/24996) | 删除重复字段 |
 | 285455 | [`火垂るの墓 ―ほたるのはか―`](https://bgm.tv/subject/285455) | 删除重复字段 |
-| 7348 | [`STAR DRIVER 輝きのタクト`](https://bgm.tv/subject/7348) | 删除重复字段 |
 | 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
