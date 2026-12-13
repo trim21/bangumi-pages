@@ -1,13 +1,10 @@
 # 待处理的条目修改
 
-total 201
+total 199
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 718908 | [`쓰레기의 사정​`](https://bgm.tv/subject/718908) | 删除不可见 Unicode 字符 |
-| 720779 | [`あまね on WAX`](https://bgm.tv/subject/720779) | 删除不可见 Unicode 字符 |
-| 720978 | [`Flappy Octane`](https://bgm.tv/subject/720978) | 删除不可见 Unicode 字符 |
-| 722300 | [`Furry College`](https://bgm.tv/subject/722300) | 删除不可见 Unicode 字符 |
+| 738924 | [`몽중유혼(夢中幽魂)`](https://bgm.tv/subject/738924) | 删除不可见 Unicode 字符 |
 | 724407 | [`Bikini Island`](https://bgm.tv/subject/724407) | 删除不可见 Unicode 字符 |
 | 725042 | [`Pigeon Hunter`](https://bgm.tv/subject/725042) | 删除不可见 Unicode 字符 |
 | 725147 | [`Scanner Force`](https://bgm.tv/subject/725147) | 删除不可见 Unicode 字符 |
@@ -100,6 +97,7 @@ total 201
 | 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 删除重复字段 |
 | 97404 | [`Doctor Who: 2006 The Runaway Bride`](https://bgm.tv/subject/97404) | 删除重复字段 |
 | 24996 | [`Tinker, Tailor, Soldier, Spy`](https://bgm.tv/subject/24996) | 删除重复字段 |
+| 227778 | [`ポチっと発明 ピカちんキット`](https://bgm.tv/subject/227778) | 删除重复字段 |
 | 285455 | [`火垂るの墓 ―ほたるのはか―`](https://bgm.tv/subject/285455) | 删除重复字段 |
 | 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
