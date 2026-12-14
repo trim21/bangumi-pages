@@ -1,12 +1,9 @@
 # 待处理的条目修改
 
-total 199
+total 196
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 738924 | [`몽중유혼(夢中幽魂)`](https://bgm.tv/subject/738924) | 删除不可见 Unicode 字符 |
-| 724407 | [`Bikini Island`](https://bgm.tv/subject/724407) | 删除不可见 Unicode 字符 |
-| 725042 | [`Pigeon Hunter`](https://bgm.tv/subject/725042) | 删除不可见 Unicode 字符 |
 | 725147 | [`Scanner Force`](https://bgm.tv/subject/725147) | 删除不可见 Unicode 字符 |
 | 728166 | [`Pictassembler`](https://bgm.tv/subject/728166) | 删除不可见 Unicode 字符 |
 | 733659 | [`Blink Planets`](https://bgm.tv/subject/733659) | 删除不可见 Unicode 字符 |
