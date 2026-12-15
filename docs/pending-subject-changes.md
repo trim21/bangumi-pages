@@ -1,21 +1,9 @@
 # 待处理的条目修改
 
-total 196
+total 184
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 725147 | [`Scanner Force`](https://bgm.tv/subject/725147) | 删除不可见 Unicode 字符 |
-| 728166 | [`Pictassembler`](https://bgm.tv/subject/728166) | 删除不可见 Unicode 字符 |
-| 733659 | [`Blink Planets`](https://bgm.tv/subject/733659) | 删除不可见 Unicode 字符 |
-| 720783 | [`薩哈嗹幻視國`](https://bgm.tv/subject/720783) | 删除不可见 Unicode 字符 |
-| 731302 | [`Dear Monster`](https://bgm.tv/subject/731302) | 删除不可见 Unicode 字符 |
-| 734266 | [`25時、赤坂で`](https://bgm.tv/subject/734266) | 删除不可见 Unicode 字符 |
-| 726818 | [`Blightsilver`](https://bgm.tv/subject/726818) | 删除不可见 Unicode 字符 |
-| 661717 | [`Hull Rupture`](https://bgm.tv/subject/661717) | 删除不可见 Unicode 字符 |
-| 705011 | [`StickDodgeVR`](https://bgm.tv/subject/705011) | 删除不可见 Unicode 字符 |
-| 710271 | [`Raygun Chess`](https://bgm.tv/subject/710271) | 删除不可见 Unicode 字符 |
-| 713172 | [`Quince Blume`](https://bgm.tv/subject/713172) | 删除不可见 Unicode 字符 |
-| 720764 | [`ミーカとイツ`](https://bgm.tv/subject/720764) | 删除不可见 Unicode 字符 |
 | 720765 | [`からくり彼女`](https://bgm.tv/subject/720765) | 删除不可见 Unicode 字符 |
 | 720777 | [`スロウアップ`](https://bgm.tv/subject/720777) | 删除不可见 Unicode 字符 |
 | 720778 | [`さんぞうさん`](https://bgm.tv/subject/720778) | 删除不可见 Unicode 字符 |
