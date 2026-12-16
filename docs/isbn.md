@@ -1,7 +1,7 @@
 # ISBN 错误
 ## <https://bgm.tv/group/topic/404801>
 
-total 216
+total 217
 
 | url | error |
 | --- |  ---  |
@@ -221,3 +221,4 @@ total 216
 | <https://bgm.tv/subject/737526> | 预期之外的 ISBN 格式 `978031850562` |
 | <https://bgm.tv/subject/738246> | 不是合法的 isbn13 <code>9784803311234</code> |
 | <https://bgm.tv/subject/739339> | 预期之外的 ISBN 格式 `4712568601730` |
+| <https://bgm.tv/subject/739564> | 预期之外的 ISBN 格式 `97811302964917` |
