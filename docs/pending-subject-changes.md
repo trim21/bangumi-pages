@@ -1,6 +1,6 @@
 # 待处理的条目修改
 
-total 173
+total 170
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
@@ -11,11 +11,6 @@ total 173
 | 703643 | [`A Tofu Tail`](https://bgm.tv/subject/703643) | 删除不可见 Unicode 字符 |
 | 719219 | [`잊혀진 들판​`](https://bgm.tv/subject/719219) | 删除不可见 Unicode 字符 |
 | 722786 | [`Echo Royale`](https://bgm.tv/subject/722786) | 删除不可见 Unicode 字符 |
-| 723290 | [`Little Farm`](https://bgm.tv/subject/723290) | 删除不可见 Unicode 字符 |
-| 722951 | [`Tunnel Rats`](https://bgm.tv/subject/722951) | 删除不可见 Unicode 字符 |
-| 724546 | [`Xenoquarium`](https://bgm.tv/subject/724546) | 删除不可见 Unicode 字符 |
-| 727648 | [`Devils Hand`](https://bgm.tv/subject/727648) | 删除不可见 Unicode 字符 |
-| 728434 | [`Fate of Gun`](https://bgm.tv/subject/728434) | 删除不可见 Unicode 字符 |
 | 729289 | [`Girl Design`](https://bgm.tv/subject/729289) | 删除不可见 Unicode 字符 |
 | 739749 | [`Spellbound​`](https://bgm.tv/subject/739749) | 删除不可见 Unicode 字符 |
 | 732008 | [`First Bite`](https://bgm.tv/subject/732008) | 删除不可见 Unicode 字符 |
@@ -95,6 +90,7 @@ total 173
 | 293874 | [`おちょやん`](https://bgm.tv/subject/293874) | 删除重复字段 |
 | 465712 | [`邂逅と再会`](https://bgm.tv/subject/465712) | 删除重复字段 |
 | 466756 | [`大夏守墓人`](https://bgm.tv/subject/466756) | 删除重复字段 |
+| 101226 | [`花子とアン`](https://bgm.tv/subject/101226) | 删除重复字段 |
 | 467066 | [`The Thing`](https://bgm.tv/subject/467066) | 删除重复字段 |
 | 242741 | [`通灵妃`](https://bgm.tv/subject/242741) | 删除重复字段 |
 | 322045 | [`金魚妻`](https://bgm.tv/subject/322045) | 删除重复字段 |
@@ -134,6 +130,7 @@ total 173
 | 713496 | [`The Songs of Distant Earth`](https://bgm.tv/subject/713496) | 统一 ISBN 写法 |
 | 713495 | [`死に急ぐ鯨たち•もぐら日記`](https://bgm.tv/subject/713495) | 统一 ISBN 写法 |
 | 615854 | [`エンジェル・プロファイル`](https://bgm.tv/subject/615854) | 统一 ISBN 写法 |
+| 738128 | [`魔法少女ノ魔女裁判 (4)`](https://bgm.tv/subject/738128) | 统一 ISBN 写法 |
 | 17754 | [`グラン・ローヴァ物語 2`](https://bgm.tv/subject/17754) | 统一 ISBN 写法 |
 | 718853 | [`월오연화 THE ART BOOK`](https://bgm.tv/subject/718853) | 统一 ISBN 写法 |
 | 704430 | [`くちづけのそのあとで`](https://bgm.tv/subject/704430) | 统一 ISBN 写法 |
