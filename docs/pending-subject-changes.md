@@ -1,16 +1,10 @@
 # 待处理的条目修改
 
-total 170
+total 165
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 734034 | [`Mining Mike`](https://bgm.tv/subject/734034) | 删除不可见 Unicode 字符 |
-| 730958 | [`Pulled Over`](https://bgm.tv/subject/730958) | 删除不可见 Unicode 字符 |
-| 734865 | [`ChiaroScuro‎`](https://bgm.tv/subject/734865) | 删除不可见 Unicode 字符 |
-| 711141 | [`The Massive`](https://bgm.tv/subject/711141) | 删除不可见 Unicode 字符 |
-| 703643 | [`A Tofu Tail`](https://bgm.tv/subject/703643) | 删除不可见 Unicode 字符 |
-| 719219 | [`잊혀진 들판​`](https://bgm.tv/subject/719219) | 删除不可见 Unicode 字符 |
-| 722786 | [`Echo Royale`](https://bgm.tv/subject/722786) | 删除不可见 Unicode 字符 |
+| 636845 | [`あの夜、社長の子供を授かりました`](https://bgm.tv/subject/636845) | 删除不可见 Unicode 字符 |
 | 729289 | [`Girl Design`](https://bgm.tv/subject/729289) | 删除不可见 Unicode 字符 |
 | 739749 | [`Spellbound​`](https://bgm.tv/subject/739749) | 删除不可见 Unicode 字符 |
 | 732008 | [`First Bite`](https://bgm.tv/subject/732008) | 删除不可见 Unicode 字符 |
@@ -166,6 +160,7 @@ total 170
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
 | 722703 | [`蟻の棲み家`](https://bgm.tv/subject/722703) | 统一 ISBN 写法 |
 | 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
+| 740129 | [`名もなき毒`](https://bgm.tv/subject/740129) | 统一 ISBN 写法 |
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
 | 737256 | [`微笑的魚`](https://bgm.tv/subject/737256) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
