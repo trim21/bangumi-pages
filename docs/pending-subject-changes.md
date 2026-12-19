@@ -1,11 +1,9 @@
 # 待处理的条目修改
 
-total 165
+total 164
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 636845 | [`あの夜、社長の子供を授かりました`](https://bgm.tv/subject/636845) | 删除不可见 Unicode 字符 |
-| 729289 | [`Girl Design`](https://bgm.tv/subject/729289) | 删除不可见 Unicode 字符 |
 | 739749 | [`Spellbound​`](https://bgm.tv/subject/739749) | 删除不可见 Unicode 字符 |
 | 732008 | [`First Bite`](https://bgm.tv/subject/732008) | 删除不可见 Unicode 字符 |
 | 737907 | [`눈 녹는 날`](https://bgm.tv/subject/737907) | 删除不可见 Unicode 字符 |
@@ -65,6 +63,7 @@ total 165
 | 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
+| 513612 | [`Girl's Heart Sensation`](https://bgm.tv/subject/513612) | 删除重复字段 |
 | 10666 | [`Doctor Who (series 1)`](https://bgm.tv/subject/10666) | 删除重复字段 |
 | 10667 | [`Doctor Who (series 2)`](https://bgm.tv/subject/10667) | 删除重复字段 |
 | 89706 | [`劇場版 NINKU -忍空-`](https://bgm.tv/subject/89706) | 删除重复字段 |
