@@ -1,11 +1,9 @@
 # 待处理的条目修改
 
-total 164
+total 163
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 739749 | [`Spellbound​`](https://bgm.tv/subject/739749) | 删除不可见 Unicode 字符 |
-| 732008 | [`First Bite`](https://bgm.tv/subject/732008) | 删除不可见 Unicode 字符 |
 | 737907 | [`눈 녹는 날`](https://bgm.tv/subject/737907) | 删除不可见 Unicode 字符 |
 | 720953 | [`Kid Hallow`](https://bgm.tv/subject/720953) | 删除不可见 Unicode 字符 |
 | 704471 | [`Cubians VR`](https://bgm.tv/subject/704471) | 删除不可见 Unicode 字符 |
@@ -121,6 +119,7 @@ total 164
 | 710758 | [`それゆけまりんちゃん 1 完全版`](https://bgm.tv/subject/710758) | 统一 ISBN 写法 |
 | 714493 | [`機動戰士ガンダム 黑衣の狩人`](https://bgm.tv/subject/714493) | 统一 ISBN 写法 |
 | 713496 | [`The Songs of Distant Earth`](https://bgm.tv/subject/713496) | 统一 ISBN 写法 |
+| 740527 | [`… Et mon tout est un homme`](https://bgm.tv/subject/740527) | 统一 ISBN 写法 |
 | 713495 | [`死に急ぐ鯨たち•もぐら日記`](https://bgm.tv/subject/713495) | 统一 ISBN 写法 |
 | 615854 | [`エンジェル・プロファイル`](https://bgm.tv/subject/615854) | 统一 ISBN 写法 |
 | 738128 | [`魔法少女ノ魔女裁判 (4)`](https://bgm.tv/subject/738128) | 统一 ISBN 写法 |
