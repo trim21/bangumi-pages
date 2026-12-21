@@ -1,21 +1,11 @@
 # 待处理的条目修改
 
-total 163
+total 154
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 737907 | [`눈 녹는 날`](https://bgm.tv/subject/737907) | 删除不可见 Unicode 字符 |
-| 720953 | [`Kid Hallow`](https://bgm.tv/subject/720953) | 删除不可见 Unicode 字符 |
-| 704471 | [`Cubians VR`](https://bgm.tv/subject/704471) | 删除不可见 Unicode 字符 |
-| 715868 | [`我看你有戏`](https://bgm.tv/subject/715868) | 删除不可见 Unicode 字符 |
-| 715870 | [`梦想的声音`](https://bgm.tv/subject/715870) | 删除不可见 Unicode 字符 |
-| 719365 | [`Star Tales`](https://bgm.tv/subject/719365) | 删除不可见 Unicode 字符 |
-| 718588 | [`セ ラ ヴィ`](https://bgm.tv/subject/718588) | 删除不可见 Unicode 字符 |
-| 722883 | [`Dream Fire`](https://bgm.tv/subject/722883) | 删除不可见 Unicode 字符 |
-| 731880 | [`BMX Gravel`](https://bgm.tv/subject/731880) | 删除不可见 Unicode 字符 |
-| 733806 | [`cold death`](https://bgm.tv/subject/733806) | 删除不可见 Unicode 字符 |
-| 733431 | [`Astrobound`](https://bgm.tv/subject/733431) | 删除不可见 Unicode 字符 |
-| 720922 | [`Fleshport`](https://bgm.tv/subject/720922) | 删除不可见 Unicode 字符 |
+| 740763 | [`Project Moon 10th Anniversary Concert`](https://bgm.tv/subject/740763) | 删除不可见 Unicode 字符 |
+| 740879 | [`Rainbow In Pieces`](https://bgm.tv/subject/740879) | 删除不可见 Unicode 字符 |
 | 703397 | [`Ookibloks`](https://bgm.tv/subject/703397) | 删除不可见 Unicode 字符 |
 | 703870 | [`Blortasia`](https://bgm.tv/subject/703870) | 删除不可见 Unicode 字符 |
 | 719013 | [`러브 오더`](https://bgm.tv/subject/719013) | 删除不可见 Unicode 字符 |
@@ -122,6 +112,7 @@ total 163
 | 740527 | [`… Et mon tout est un homme`](https://bgm.tv/subject/740527) | 统一 ISBN 写法 |
 | 713495 | [`死に急ぐ鯨たち•もぐら日記`](https://bgm.tv/subject/713495) | 统一 ISBN 写法 |
 | 615854 | [`エンジェル・プロファイル`](https://bgm.tv/subject/615854) | 统一 ISBN 写法 |
+| 740768 | [`彼女たちのカンプグルッペ`](https://bgm.tv/subject/740768) | 统一 ISBN 写法 |
 | 738128 | [`魔法少女ノ魔女裁判 (4)`](https://bgm.tv/subject/738128) | 统一 ISBN 写法 |
 | 17754 | [`グラン・ローヴァ物語 2`](https://bgm.tv/subject/17754) | 统一 ISBN 写法 |
 | 718853 | [`월오연화 THE ART BOOK`](https://bgm.tv/subject/718853) | 统一 ISBN 写法 |
