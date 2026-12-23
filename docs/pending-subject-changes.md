@@ -1,24 +1,10 @@
 # 待处理的条目修改
 
-total 152
+total 138
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 740986 | [`とまれ見よ`](https://bgm.tv/subject/740986) | 删除不可见 Unicode 字符 |
-| 719013 | [`러브 오더`](https://bgm.tv/subject/719013) | 删除不可见 Unicode 字符 |
-| 721898 | [`Soulivion`](https://bgm.tv/subject/721898) | 删除不可见 Unicode 字符 |
-| 722505 | [`Make Sail`](https://bgm.tv/subject/722505) | 删除不可见 Unicode 字符 |
-| 724454 | [`h8machine`](https://bgm.tv/subject/724454) | 删除不可见 Unicode 字符 |
-| 724829 | [`Pipo Park`](https://bgm.tv/subject/724829) | 删除不可见 Unicode 字符 |
-| 731649 | [`Above Par`](https://bgm.tv/subject/731649) | 删除不可见 Unicode 字符 |
-| 721185 | [`51:22:51`](https://bgm.tv/subject/721185) | 删除不可见 Unicode 字符 |
-| 712555 | [`壮士出征`](https://bgm.tv/subject/712555) | 删除不可见 Unicode 字符 |
-| 717886 | [`四大名助`](https://bgm.tv/subject/717886) | 删除不可见 Unicode 字符 |
-| 723004 | [`Here Nya`](https://bgm.tv/subject/723004) | 删除不可见 Unicode 字符 |
-| 723968 | [`Fishards`](https://bgm.tv/subject/723968) | 删除不可见 Unicode 字符 |
-| 724081 | [`Emoji TD`](https://bgm.tv/subject/724081) | 删除不可见 Unicode 字符 |
-| 724879 | [`MeetCute`](https://bgm.tv/subject/724879) | 删除不可见 Unicode 字符 |
-| 727205 | [`Flare Up`](https://bgm.tv/subject/727205) | 删除不可见 Unicode 字符 |
+| 741094 | [`Witch Hunt`](https://bgm.tv/subject/741094) | 删除不可见 Unicode 字符 |
 | 728239 | [`Farwoods`](https://bgm.tv/subject/728239) | 删除不可见 Unicode 字符 |
 | 732749 | [`OrbRider`](https://bgm.tv/subject/732749) | 删除不可见 Unicode 字符 |
 | 732939 | [`Ardarium`](https://bgm.tv/subject/732939) | 删除不可见 Unicode 字符 |
