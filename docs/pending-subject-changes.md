@@ -1,24 +1,11 @@
 # 待处理的条目修改
 
-total 138
+total 125
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 741094 | [`Witch Hunt`](https://bgm.tv/subject/741094) | 删除不可见 Unicode 字符 |
-| 728239 | [`Farwoods`](https://bgm.tv/subject/728239) | 删除不可见 Unicode 字符 |
-| 732749 | [`OrbRider`](https://bgm.tv/subject/732749) | 删除不可见 Unicode 字符 |
-| 732939 | [`Ardarium`](https://bgm.tv/subject/732939) | 删除不可见 Unicode 字符 |
-| 727878 | [`Tank 99`](https://bgm.tv/subject/727878) | 删除不可见 Unicode 字符 |
-| 731304 | [`Pusheep`](https://bgm.tv/subject/731304) | 删除不可见 Unicode 字符 |
-| 716092 | [`大人物`](https://bgm.tv/subject/716092) | 删除不可见 Unicode 字符 |
-| 718236 | [`兰陵王`](https://bgm.tv/subject/718236) | 删除不可见 Unicode 字符 |
-| 719276 | [`맞바람​`](https://bgm.tv/subject/719276) | 删除不可见 Unicode 字符 |
-| 719347 | [`DELETE​`](https://bgm.tv/subject/719347) | 删除不可见 Unicode 字符 |
-| 719380 | [`美人鱼`](https://bgm.tv/subject/719380) | 删除不可见 Unicode 字符 |
-| 720768 | [`赤い月`](https://bgm.tv/subject/720768) | 删除不可见 Unicode 字符 |
-| 737705 | [`싱잇!`](https://bgm.tv/subject/737705) | 删除不可见 Unicode 字符 |
-| 733932 | [`告白​`](https://bgm.tv/subject/733932) | 删除不可见 Unicode 字符 |
-| 703775 | [`OESE`](https://bgm.tv/subject/703775) | 删除不可见 Unicode 字符 |
+| 741312 | [`B.P.R.D.: The Devil You Know Volume 2: Pandemonium`](https://bgm.tv/subject/741312) | 删除不可见 Unicode 字符 |
+| 741343 | [`B.P.R.D.: 1946-1948`](https://bgm.tv/subject/741343) | 删除不可见 Unicode 字符 |
 | 704184 | [`CUDA`](https://bgm.tv/subject/704184) | 删除不可见 Unicode 字符 |
 | 728193 | [`Ants`](https://bgm.tv/subject/728193) | 删除不可见 Unicode 字符 |
 | 732848 | [`STAX`](https://bgm.tv/subject/732848) | 删除不可见 Unicode 字符 |
@@ -49,12 +36,12 @@ total 138
 | 392280 | [`人生若如初见`](https://bgm.tv/subject/392280) | 删除重复字段 |
 | 507264 | [`Mermaid Star`](https://bgm.tv/subject/507264) | 删除重复字段 |
 | 608570 | [`我々は宇宙人`](https://bgm.tv/subject/608570) | 删除重复字段 |
+| 101226 | [`花子とアン`](https://bgm.tv/subject/101226) | 删除重复字段 |
 | 171935 | [`少年H 映画`](https://bgm.tv/subject/171935) | 删除重复字段 |
 | 213767 | [`フラガール`](https://bgm.tv/subject/213767) | 删除重复字段 |
 | 293874 | [`おちょやん`](https://bgm.tv/subject/293874) | 删除重复字段 |
 | 465712 | [`邂逅と再会`](https://bgm.tv/subject/465712) | 删除重复字段 |
 | 466756 | [`大夏守墓人`](https://bgm.tv/subject/466756) | 删除重复字段 |
-| 101226 | [`花子とアン`](https://bgm.tv/subject/101226) | 删除重复字段 |
 | 467066 | [`The Thing`](https://bgm.tv/subject/467066) | 删除重复字段 |
 | 242741 | [`通灵妃`](https://bgm.tv/subject/242741) | 删除重复字段 |
 | 322045 | [`金魚妻`](https://bgm.tv/subject/322045) | 删除重复字段 |
@@ -79,8 +66,8 @@ total 138
 | 706715 | [`Blood Communion: A Tale of Prince Lestat`](https://bgm.tv/subject/706715) | 统一 ISBN 写法 |
 | 709506 | [`The Art of Magic: The Gathering - Ixalan`](https://bgm.tv/subject/709506) | 统一 ISBN 写法 |
 | 304148 | [`陰獣トリステサ― 池上遼一幻想作品集`](https://bgm.tv/subject/304148) | 统一 ISBN 写法 |
-| 707556 | [`Avalon: The Warlock Diaries Vol. 1`](https://bgm.tv/subject/707556) | 统一 ISBN 写法 |
 | 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 统一 ISBN 写法 |
+| 707556 | [`Avalon: The Warlock Diaries Vol. 1`](https://bgm.tv/subject/707556) | 统一 ISBN 写法 |
 | 717780 | [`ラジオの仏 : 山本の夢辞書1975-2004`](https://bgm.tv/subject/717780) | 统一 ISBN 写法 |
 | 737310 | [`風立ちぬ　宮崎 駿の妄想カムバック`](https://bgm.tv/subject/737310) | 统一 ISBN 写法 |
 | 712054 | [`百合写真集 オンナノコたちのヒミツ`](https://bgm.tv/subject/712054) | 统一 ISBN 写法 |
@@ -96,9 +83,9 @@ total 138
 | 713495 | [`死に急ぐ鯨たち•もぐら日記`](https://bgm.tv/subject/713495) | 统一 ISBN 写法 |
 | 615854 | [`エンジェル・プロファイル`](https://bgm.tv/subject/615854) | 统一 ISBN 写法 |
 | 740768 | [`彼女たちのカンプグルッペ`](https://bgm.tv/subject/740768) | 统一 ISBN 写法 |
-| 738128 | [`魔法少女ノ魔女裁判 (4)`](https://bgm.tv/subject/738128) | 统一 ISBN 写法 |
-| 17754 | [`グラン・ローヴァ物語 2`](https://bgm.tv/subject/17754) | 统一 ISBN 写法 |
 | 741047 | [`薄雲花魁　なぞとき座敷`](https://bgm.tv/subject/741047) | 统一 ISBN 写法 |
+| 17754 | [`グラン・ローヴァ物語 2`](https://bgm.tv/subject/17754) | 统一 ISBN 写法 |
+| 738128 | [`魔法少女ノ魔女裁判 (4)`](https://bgm.tv/subject/738128) | 统一 ISBN 写法 |
 | 718853 | [`월오연화 THE ART BOOK`](https://bgm.tv/subject/718853) | 统一 ISBN 写法 |
 | 704430 | [`くちづけのそのあとで`](https://bgm.tv/subject/704430) | 统一 ISBN 写法 |
 | 719249 | [`City of Last Chances`](https://bgm.tv/subject/719249) | 统一 ISBN 写法 |
@@ -109,31 +96,31 @@ total 138
 | 719156 | [`The Garden of Rama`](https://bgm.tv/subject/719156) | 统一 ISBN 写法 |
 | 736682 | [`エントツにのぼる子`](https://bgm.tv/subject/736682) | 统一 ISBN 写法 |
 | 713221 | [`無関係な死•時の崖`](https://bgm.tv/subject/713221) | 统一 ISBN 写法 |
-| 708265 | [`極めてかもしだ 5`](https://bgm.tv/subject/708265) | 统一 ISBN 写法 |
 | 395630 | [`極めてかもしだ 1`](https://bgm.tv/subject/395630) | 统一 ISBN 写法 |
 | 395631 | [`極めてかもしだ 2`](https://bgm.tv/subject/395631) | 统一 ISBN 写法 |
 | 395632 | [`極めてかもしだ 3`](https://bgm.tv/subject/395632) | 统一 ISBN 写法 |
-| 708264 | [`極めてかもしだ 4`](https://bgm.tv/subject/708264) | 统一 ISBN 写法 |
+| 708265 | [`極めてかもしだ 5`](https://bgm.tv/subject/708265) | 统一 ISBN 写法 |
 | 708266 | [`極めてかもしだ 6`](https://bgm.tv/subject/708266) | 统一 ISBN 写法 |
+| 708264 | [`極めてかもしだ 4`](https://bgm.tv/subject/708264) | 统一 ISBN 写法 |
 | 709613 | [`天使派リョウ (3)`](https://bgm.tv/subject/709613) | 统一 ISBN 写法 |
 | 706253 | [`The King's City`](https://bgm.tv/subject/706253) | 统一 ISBN 写法 |
 | 706791 | [`The Trespassers`](https://bgm.tv/subject/706791) | 统一 ISBN 写法 |
 | 598004 | [`情繫三生：天寶`](https://bgm.tv/subject/598004) | 统一 ISBN 写法 |
 | 736972 | [`ダリヤ・ダリヤ`](https://bgm.tv/subject/736972) | 统一 ISBN 写法 |
 | 718974 | [`スクープ!青春`](https://bgm.tv/subject/718974) | 统一 ISBN 写法 |
-| 736971 | [`恋人のいる街`](https://bgm.tv/subject/736971) | 统一 ISBN 写法 |
 | 91 | [`xxxHOLiC (2)`](https://bgm.tv/subject/91) | 统一 ISBN 写法 |
 | 88596 | [`くまみこ (1)`](https://bgm.tv/subject/88596) | 统一 ISBN 写法 |
 | 718047 | [`羅刹の家 (4)`](https://bgm.tv/subject/718047) | 统一 ISBN 写法 |
 | 736120 | [`青のマーブル`](https://bgm.tv/subject/736120) | 统一 ISBN 写法 |
+| 736971 | [`恋人のいる街`](https://bgm.tv/subject/736971) | 统一 ISBN 写法 |
 | 737068 | [`0秒前の彼女`](https://bgm.tv/subject/737068) | 统一 ISBN 写法 |
 | 608386 | [`十鬼の絆 壱`](https://bgm.tv/subject/608386) | 统一 ISBN 写法 |
 | 608387 | [`十鬼の絆 弐`](https://bgm.tv/subject/608387) | 统一 ISBN 写法 |
+| 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
+| 740129 | [`名もなき毒`](https://bgm.tv/subject/740129) | 统一 ISBN 写法 |
 | 433478 | [`旅のラゴス`](https://bgm.tv/subject/433478) | 统一 ISBN 写法 |
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
 | 722703 | [`蟻の棲み家`](https://bgm.tv/subject/722703) | 统一 ISBN 写法 |
-| 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
-| 740129 | [`名もなき毒`](https://bgm.tv/subject/740129) | 统一 ISBN 写法 |
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
 | 737256 | [`微笑的魚`](https://bgm.tv/subject/737256) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
