@@ -1,24 +1,14 @@
 # 待处理的条目修改
 
-total 125
+total 115
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 741312 | [`B.P.R.D.: The Devil You Know Volume 2: Pandemonium`](https://bgm.tv/subject/741312) | 删除不可见 Unicode 字符 |
-| 741343 | [`B.P.R.D.: 1946-1948`](https://bgm.tv/subject/741343) | 删除不可见 Unicode 字符 |
-| 704184 | [`CUDA`](https://bgm.tv/subject/704184) | 删除不可见 Unicode 字符 |
-| 728193 | [`Ants`](https://bgm.tv/subject/728193) | 删除不可见 Unicode 字符 |
-| 732848 | [`STAX`](https://bgm.tv/subject/732848) | 删除不可见 Unicode 字符 |
-| 310760 | [`がんばれ!キッカーズスペシャル ひとりぼっちのエースストライカー`](https://bgm.tv/subject/310760) | 删除重复字段 |
-| 73900 | [`問題児たちが異世界から来るそうですよ？ Vol.1 特典CD`](https://bgm.tv/subject/73900) | 删除重复字段 |
-| 297321 | [`悪魔の手毬唄～金田一耕助、ふたたび～`](https://bgm.tv/subject/297321) | 删除重复字段 |
-| 556465 | [`Scarlet Driverz 160 from 東方紅魔郷`](https://bgm.tv/subject/556465) | 删除重复字段 |
-| 97404 | [`Doctor Who: 2006 The Runaway Bride`](https://bgm.tv/subject/97404) | 删除重复字段 |
-| 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 删除重复字段 |
-| 24996 | [`Tinker, Tailor, Soldier, Spy`](https://bgm.tv/subject/24996) | 删除重复字段 |
-| 227778 | [`ポチっと発明 ピカちんキット`](https://bgm.tv/subject/227778) | 删除重复字段 |
-| 285455 | [`火垂るの墓 ―ほたるのはか―`](https://bgm.tv/subject/285455) | 删除重复字段 |
-| 551301 | [`えんどれすにゅーわーるど`](https://bgm.tv/subject/551301) | 删除重复字段 |
+| 741587 | [`Itty Bitty Hellboy: The Search for the Were-Jaguar!`](https://bgm.tv/subject/741587) | 删除不可见 Unicode 字符 |
+| 741559 | [`The visitor: How and Why He Stayed`](https://bgm.tv/subject/741559) | 删除不可见 Unicode 字符 |
+| 741560 | [`Rasputin: The Voice of the Dragon`](https://bgm.tv/subject/741560) | 删除不可见 Unicode 字符 |
+| 741538 | [`Witchfinder Omnibus Volume 2`](https://bgm.tv/subject/741538) | 删除不可见 Unicode 字符 |
+| 741586 | [`Itty Bitty Hellboy`](https://bgm.tv/subject/741586) | 删除不可见 Unicode 字符 |
 | 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
 | 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
 | 513612 | [`Girl's Heart Sensation`](https://bgm.tv/subject/513612) | 删除重复字段 |
@@ -29,6 +19,7 @@ total 125
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
 | 23452 | [`みどりのマキバオー`](https://bgm.tv/subject/23452) | 删除重复字段 |
 | 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
+| 36407 | [`パーマネント野ばら`](https://bgm.tv/subject/36407) | 删除重复字段 |
 | 712665 | [`Get Smart, Again!`](https://bgm.tv/subject/712665) | 删除重复字段 |
 | 719645 | [`Night of Bloom`](https://bgm.tv/subject/719645) | 删除重复字段 |
 | 262709 | [`神ノ牙-JINGA-`](https://bgm.tv/subject/262709) | 删除重复字段 |
@@ -66,7 +57,6 @@ total 125
 | 706715 | [`Blood Communion: A Tale of Prince Lestat`](https://bgm.tv/subject/706715) | 统一 ISBN 写法 |
 | 709506 | [`The Art of Magic: The Gathering - Ixalan`](https://bgm.tv/subject/709506) | 统一 ISBN 写法 |
 | 304148 | [`陰獣トリステサ― 池上遼一幻想作品集`](https://bgm.tv/subject/304148) | 统一 ISBN 写法 |
-| 708155 | [`Cairo Jim in Search of Martenarten`](https://bgm.tv/subject/708155) | 统一 ISBN 写法 |
 | 707556 | [`Avalon: The Warlock Diaries Vol. 1`](https://bgm.tv/subject/707556) | 统一 ISBN 写法 |
 | 717780 | [`ラジオの仏 : 山本の夢辞書1975-2004`](https://bgm.tv/subject/717780) | 统一 ISBN 写法 |
 | 737310 | [`風立ちぬ　宮崎 駿の妄想カムバック`](https://bgm.tv/subject/737310) | 统一 ISBN 写法 |
