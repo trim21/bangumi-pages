@@ -1,10 +1,11 @@
 # 待处理的条目修改
 
-total 115
+total 116
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
 | 741587 | [`Itty Bitty Hellboy: The Search for the Were-Jaguar!`](https://bgm.tv/subject/741587) | 删除不可见 Unicode 字符 |
+| 630845 | [`엔딩인 줄 알고 돌아왔더니 장르가 바뀜`](https://bgm.tv/subject/630845) | 删除不可见 Unicode 字符 |
 | 741559 | [`The visitor: How and Why He Stayed`](https://bgm.tv/subject/741559) | 删除不可见 Unicode 字符 |
 | 741560 | [`Rasputin: The Voice of the Dragon`](https://bgm.tv/subject/741560) | 删除不可见 Unicode 字符 |
 | 741538 | [`Witchfinder Omnibus Volume 2`](https://bgm.tv/subject/741538) | 删除不可见 Unicode 字符 |
