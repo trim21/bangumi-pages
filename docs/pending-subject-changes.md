@@ -1,6 +1,6 @@
 # 待处理的条目修改
 
-total 116
+total 117
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
@@ -35,6 +35,7 @@ total 116
 | 465712 | [`邂逅と再会`](https://bgm.tv/subject/465712) | 删除重复字段 |
 | 466756 | [`大夏守墓人`](https://bgm.tv/subject/466756) | 删除重复字段 |
 | 467066 | [`The Thing`](https://bgm.tv/subject/467066) | 删除重复字段 |
+| 409652 | [`THE DAYS`](https://bgm.tv/subject/409652) | 删除重复字段 |
 | 242741 | [`通灵妃`](https://bgm.tv/subject/242741) | 删除重复字段 |
 | 322045 | [`金魚妻`](https://bgm.tv/subject/322045) | 删除重复字段 |
 | 229624 | [`追憶`](https://bgm.tv/subject/229624) | 删除重复字段 |
