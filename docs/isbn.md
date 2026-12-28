@@ -1,7 +1,7 @@
 # ISBN 错误
 ## <https://bgm.tv/group/topic/404801>
 
-total 219
+total 220
 
 | url | error |
 | --- |  ---  |
@@ -9,6 +9,7 @@ total 219
 | <https://bgm.tv/subject/1612> | 包含多个不匹配的 ISBN |
 | <https://bgm.tv/subject/15350> | 预期之外的 ISBN 格式 `761941249186` |
 | <https://bgm.tv/subject/47300> | 预期之外的 ISBN 格式 `97840471359` |
+| <https://bgm.tv/subject/77069> | 包含多个不匹配的 ISBN |
 | <https://bgm.tv/subject/78309> | 包含多个不匹配的 ISBN |
 | <https://bgm.tv/subject/111172> | 包含多个不匹配的 ISBN |
 | <https://bgm.tv/subject/111203> | 包含多个不匹配的 ISBN |
