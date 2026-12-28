@@ -1,26 +1,20 @@
 # 待处理的条目修改
 
-total 117
+total 111
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
 | 741587 | [`Itty Bitty Hellboy: The Search for the Were-Jaguar!`](https://bgm.tv/subject/741587) | 删除不可见 Unicode 字符 |
-| 630845 | [`엔딩인 줄 알고 돌아왔더니 장르가 바뀜`](https://bgm.tv/subject/630845) | 删除不可见 Unicode 字符 |
 | 741559 | [`The visitor: How and Why He Stayed`](https://bgm.tv/subject/741559) | 删除不可见 Unicode 字符 |
 | 741560 | [`Rasputin: The Voice of the Dragon`](https://bgm.tv/subject/741560) | 删除不可见 Unicode 字符 |
 | 741538 | [`Witchfinder Omnibus Volume 2`](https://bgm.tv/subject/741538) | 删除不可见 Unicode 字符 |
+| 77930 | [`Batgirl/Robin Year One`](https://bgm.tv/subject/77930) | 删除不可见 Unicode 字符 |
 | 741586 | [`Itty Bitty Hellboy`](https://bgm.tv/subject/741586) | 删除不可见 Unicode 字符 |
-| 731502 | [`无限暖暖——时光缝合的扉页`](https://bgm.tv/subject/731502) | 删除重复字段 |
-| 287656 | [`ESQUARIA VOCAL BEST 002`](https://bgm.tv/subject/287656) | 删除重复字段 |
-| 513612 | [`Girl's Heart Sensation`](https://bgm.tv/subject/513612) | 删除重复字段 |
-| 10666 | [`Doctor Who (series 1)`](https://bgm.tv/subject/10666) | 删除重复字段 |
-| 10667 | [`Doctor Who (series 2)`](https://bgm.tv/subject/10667) | 删除重复字段 |
-| 89706 | [`劇場版 NINKU -忍空-`](https://bgm.tv/subject/89706) | 删除重复字段 |
-| 56995 | [`がんばれ!キッカーズ`](https://bgm.tv/subject/56995) | 删除重复字段 |
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
 | 23452 | [`みどりのマキバオー`](https://bgm.tv/subject/23452) | 删除重复字段 |
 | 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
 | 36407 | [`パーマネント野ばら`](https://bgm.tv/subject/36407) | 删除重复字段 |
+| 639020 | [`ザ・ファブル 第2期`](https://bgm.tv/subject/639020) | 删除重复字段 |
 | 712665 | [`Get Smart, Again!`](https://bgm.tv/subject/712665) | 删除重复字段 |
 | 719645 | [`Night of Bloom`](https://bgm.tv/subject/719645) | 删除重复字段 |
 | 262709 | [`神ノ牙-JINGA-`](https://bgm.tv/subject/262709) | 删除重复字段 |
