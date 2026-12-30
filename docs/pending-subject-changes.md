@@ -13,8 +13,8 @@ total 113
 | 742776 | [`有人在家嗎`](https://bgm.tv/subject/742776) | 删除不可见 Unicode 字符 |
 | 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
 | 23452 | [`みどりのマキバオー`](https://bgm.tv/subject/23452) | 删除重复字段 |
-| 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
 | 36407 | [`パーマネント野ばら`](https://bgm.tv/subject/36407) | 删除重复字段 |
+| 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
 | 639020 | [`ザ・ファブル 第2期`](https://bgm.tv/subject/639020) | 删除重复字段 |
 | 712665 | [`Get Smart, Again!`](https://bgm.tv/subject/712665) | 删除重复字段 |
 | 719645 | [`Night of Bloom`](https://bgm.tv/subject/719645) | 删除重复字段 |
@@ -70,24 +70,24 @@ total 113
 | 713495 | [`死に急ぐ鯨たち•もぐら日記`](https://bgm.tv/subject/713495) | 统一 ISBN 写法 |
 | 615854 | [`エンジェル・プロファイル`](https://bgm.tv/subject/615854) | 统一 ISBN 写法 |
 | 740768 | [`彼女たちのカンプグルッペ`](https://bgm.tv/subject/740768) | 统一 ISBN 写法 |
-| 741047 | [`薄雲花魁　なぞとき座敷`](https://bgm.tv/subject/741047) | 统一 ISBN 写法 |
 | 17754 | [`グラン・ローヴァ物語 2`](https://bgm.tv/subject/17754) | 统一 ISBN 写法 |
 | 738128 | [`魔法少女ノ魔女裁判 (4)`](https://bgm.tv/subject/738128) | 统一 ISBN 写法 |
+| 741047 | [`薄雲花魁　なぞとき座敷`](https://bgm.tv/subject/741047) | 统一 ISBN 写法 |
 | 718853 | [`월오연화 THE ART BOOK`](https://bgm.tv/subject/718853) | 统一 ISBN 写法 |
 | 704430 | [`くちづけのそのあとで`](https://bgm.tv/subject/704430) | 统一 ISBN 写法 |
 | 719249 | [`City of Last Chances`](https://bgm.tv/subject/719249) | 统一 ISBN 写法 |
 | 719256 | [`Lives of Bitter Rain`](https://bgm.tv/subject/719256) | 统一 ISBN 写法 |
 | 738326 | [`まんが訳　稲生物怪録`](https://bgm.tv/subject/738326) | 统一 ISBN 写法 |
-| 707627 | [`The Art of Sam Yang`](https://bgm.tv/subject/707627) | 统一 ISBN 写法 |
 | 708862 | [`一撃悩殺♡サツキ先生`](https://bgm.tv/subject/708862) | 统一 ISBN 写法 |
+| 707627 | [`The Art of Sam Yang`](https://bgm.tv/subject/707627) | 统一 ISBN 写法 |
 | 719156 | [`The Garden of Rama`](https://bgm.tv/subject/719156) | 统一 ISBN 写法 |
 | 736682 | [`エントツにのぼる子`](https://bgm.tv/subject/736682) | 统一 ISBN 写法 |
 | 713221 | [`無関係な死•時の崖`](https://bgm.tv/subject/713221) | 统一 ISBN 写法 |
+| 708265 | [`極めてかもしだ 5`](https://bgm.tv/subject/708265) | 统一 ISBN 写法 |
+| 708266 | [`極めてかもしだ 6`](https://bgm.tv/subject/708266) | 统一 ISBN 写法 |
 | 395630 | [`極めてかもしだ 1`](https://bgm.tv/subject/395630) | 统一 ISBN 写法 |
 | 395631 | [`極めてかもしだ 2`](https://bgm.tv/subject/395631) | 统一 ISBN 写法 |
 | 395632 | [`極めてかもしだ 3`](https://bgm.tv/subject/395632) | 统一 ISBN 写法 |
-| 708265 | [`極めてかもしだ 5`](https://bgm.tv/subject/708265) | 统一 ISBN 写法 |
-| 708266 | [`極めてかもしだ 6`](https://bgm.tv/subject/708266) | 统一 ISBN 写法 |
 | 708264 | [`極めてかもしだ 4`](https://bgm.tv/subject/708264) | 统一 ISBN 写法 |
 | 709613 | [`天使派リョウ (3)`](https://bgm.tv/subject/709613) | 统一 ISBN 写法 |
 | 706253 | [`The King's City`](https://bgm.tv/subject/706253) | 统一 ISBN 写法 |
@@ -103,11 +103,11 @@ total 113
 | 737068 | [`0秒前の彼女`](https://bgm.tv/subject/737068) | 统一 ISBN 写法 |
 | 608386 | [`十鬼の絆 壱`](https://bgm.tv/subject/608386) | 统一 ISBN 写法 |
 | 608387 | [`十鬼の絆 弐`](https://bgm.tv/subject/608387) | 统一 ISBN 写法 |
-| 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
-| 740129 | [`名もなき毒`](https://bgm.tv/subject/740129) | 统一 ISBN 写法 |
 | 433478 | [`旅のラゴス`](https://bgm.tv/subject/433478) | 统一 ISBN 写法 |
 | 706131 | [`Cold Boots`](https://bgm.tv/subject/706131) | 统一 ISBN 写法 |
 | 722703 | [`蟻の棲み家`](https://bgm.tv/subject/722703) | 统一 ISBN 写法 |
+| 734265 | [`記憶の鍵盤`](https://bgm.tv/subject/734265) | 统一 ISBN 写法 |
+| 740129 | [`名もなき毒`](https://bgm.tv/subject/740129) | 统一 ISBN 写法 |
 | 706286 | [`True Path`](https://bgm.tv/subject/706286) | 统一 ISBN 写法 |
 | 737256 | [`微笑的魚`](https://bgm.tv/subject/737256) | 统一 ISBN 写法 |
 | 722212 | [`甘い闇`](https://bgm.tv/subject/722212) | 统一 ISBN 写法 |
