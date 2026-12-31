@@ -1,19 +1,15 @@
 # 待处理的条目修改
 
-total 113
+total 110
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
 | 741587 | [`Itty Bitty Hellboy: The Search for the Were-Jaguar!`](https://bgm.tv/subject/741587) | 删除不可见 Unicode 字符 |
 | 741559 | [`The visitor: How and Why He Stayed`](https://bgm.tv/subject/741559) | 删除不可见 Unicode 字符 |
 | 741560 | [`Rasputin: The Voice of the Dragon`](https://bgm.tv/subject/741560) | 删除不可见 Unicode 字符 |
-| 716363 | [`Poliklinika: Physician Simulator`](https://bgm.tv/subject/716363) | 删除不可见 Unicode 字符 |
 | 741538 | [`Witchfinder Omnibus Volume 2`](https://bgm.tv/subject/741538) | 删除不可见 Unicode 字符 |
+| 743119 | [`Here Comes The Pride`](https://bgm.tv/subject/743119) | 删除不可见 Unicode 字符 |
 | 741586 | [`Itty Bitty Hellboy`](https://bgm.tv/subject/741586) | 删除不可见 Unicode 字符 |
-| 742776 | [`有人在家嗎`](https://bgm.tv/subject/742776) | 删除不可见 Unicode 字符 |
-| 734301 | [`Kirameki Sensation!`](https://bgm.tv/subject/734301) | 删除重复字段 |
-| 23452 | [`みどりのマキバオー`](https://bgm.tv/subject/23452) | 删除重复字段 |
-| 36407 | [`パーマネント野ばら`](https://bgm.tv/subject/36407) | 删除重复字段 |
 | 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
 | 639020 | [`ザ・ファブル 第2期`](https://bgm.tv/subject/639020) | 删除重复字段 |
 | 712665 | [`Get Smart, Again!`](https://bgm.tv/subject/712665) | 删除重复字段 |
@@ -92,6 +88,7 @@ total 113
 | 709613 | [`天使派リョウ (3)`](https://bgm.tv/subject/709613) | 统一 ISBN 写法 |
 | 706253 | [`The King's City`](https://bgm.tv/subject/706253) | 统一 ISBN 写法 |
 | 706791 | [`The Trespassers`](https://bgm.tv/subject/706791) | 统一 ISBN 写法 |
+| 742999 | [`夢にも思わない`](https://bgm.tv/subject/742999) | 统一 ISBN 写法 |
 | 598004 | [`情繫三生：天寶`](https://bgm.tv/subject/598004) | 统一 ISBN 写法 |
 | 736972 | [`ダリヤ・ダリヤ`](https://bgm.tv/subject/736972) | 统一 ISBN 写法 |
 | 718974 | [`スクープ!青春`](https://bgm.tv/subject/718974) | 统一 ISBN 写法 |
