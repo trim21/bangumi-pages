@@ -1,18 +1,11 @@
 # 待处理的条目修改
 
-total 110
+total 106
 
 | id | 条目 | 修改类型 |
 | --- | --- | --- |
-| 741587 | [`Itty Bitty Hellboy: The Search for the Were-Jaguar!`](https://bgm.tv/subject/741587) | 删除不可见 Unicode 字符 |
-| 741559 | [`The visitor: How and Why He Stayed`](https://bgm.tv/subject/741559) | 删除不可见 Unicode 字符 |
-| 741560 | [`Rasputin: The Voice of the Dragon`](https://bgm.tv/subject/741560) | 删除不可见 Unicode 字符 |
-| 741538 | [`Witchfinder Omnibus Volume 2`](https://bgm.tv/subject/741538) | 删除不可见 Unicode 字符 |
-| 743119 | [`Here Comes The Pride`](https://bgm.tv/subject/743119) | 删除不可见 Unicode 字符 |
-| 741586 | [`Itty Bitty Hellboy`](https://bgm.tv/subject/741586) | 删除不可见 Unicode 字符 |
-| 132959 | [`12人の優しい日本人`](https://bgm.tv/subject/132959) | 删除重复字段 |
-| 639020 | [`ザ・ファブル 第2期`](https://bgm.tv/subject/639020) | 删除重复字段 |
-| 712665 | [`Get Smart, Again!`](https://bgm.tv/subject/712665) | 删除重复字段 |
+| 159655 | [`快傑蒸気探偵団〈1〉白き闇の少年探偵`](https://bgm.tv/subject/159655) | 删除重复字段 |
+| 159656 | [`快傑蒸気探偵団〈2〉緑の風の天使`](https://bgm.tv/subject/159656) | 删除重复字段 |
 | 719645 | [`Night of Bloom`](https://bgm.tv/subject/719645) | 删除重复字段 |
 | 262709 | [`神ノ牙-JINGA-`](https://bgm.tv/subject/262709) | 删除重复字段 |
 | 199401 | [`愛を乞うひと`](https://bgm.tv/subject/199401) | 删除重复字段 |
@@ -29,6 +22,7 @@ total 110
 | 409652 | [`THE DAYS`](https://bgm.tv/subject/409652) | 删除重复字段 |
 | 242741 | [`通灵妃`](https://bgm.tv/subject/242741) | 删除重复字段 |
 | 322045 | [`金魚妻`](https://bgm.tv/subject/322045) | 删除重复字段 |
+| 743366 | [`初学者`](https://bgm.tv/subject/743366) | 删除重复字段 |
 | 229624 | [`追憶`](https://bgm.tv/subject/229624) | 删除重复字段 |
 | 736799 | [`STAR`](https://bgm.tv/subject/736799) | 删除重复字段 |
 | 718614 | [`死に戻り皇女は前世の夫の初恋を成就させるため、身代わりの死を望む 下`](https://bgm.tv/subject/718614) | 统一 ISBN 写法 |
@@ -49,11 +43,13 @@ total 110
 | 121898 | [`ガールズ&パンツァー コミックアンソロジー`](https://bgm.tv/subject/121898) | 统一 ISBN 写法 |
 | 706715 | [`Blood Communion: A Tale of Prince Lestat`](https://bgm.tv/subject/706715) | 统一 ISBN 写法 |
 | 709506 | [`The Art of Magic: The Gathering - Ixalan`](https://bgm.tv/subject/709506) | 统一 ISBN 写法 |
+| 159655 | [`快傑蒸気探偵団〈1〉白き闇の少年探偵`](https://bgm.tv/subject/159655) | 统一 ISBN 写法 |
 | 304148 | [`陰獣トリステサ― 池上遼一幻想作品集`](https://bgm.tv/subject/304148) | 统一 ISBN 写法 |
 | 707556 | [`Avalon: The Warlock Diaries Vol. 1`](https://bgm.tv/subject/707556) | 统一 ISBN 写法 |
 | 717780 | [`ラジオの仏 : 山本の夢辞書1975-2004`](https://bgm.tv/subject/717780) | 统一 ISBN 写法 |
 | 737310 | [`風立ちぬ　宮崎 駿の妄想カムバック`](https://bgm.tv/subject/737310) | 统一 ISBN 写法 |
 | 712054 | [`百合写真集 オンナノコたちのヒミツ`](https://bgm.tv/subject/712054) | 统一 ISBN 写法 |
+| 159656 | [`快傑蒸気探偵団〈2〉緑の風の天使`](https://bgm.tv/subject/159656) | 统一 ISBN 写法 |
 | 719264 | [`裏町セレナーデ : 滝田ゆう作品集`](https://bgm.tv/subject/719264) | 统一 ISBN 写法 |
 | 603281 | [`アンジェリーク ルトゥール（2）`](https://bgm.tv/subject/603281) | 统一 ISBN 写法 |
 | 699010 | [`The Transformers: Dark Prelude`](https://bgm.tv/subject/699010) | 统一 ISBN 写法 |
